@@ -156,7 +156,7 @@
     function renderCart(){
       var items = loadCart();
       if(!items.length){
-        cartPage.innerHTML = '<div class="empty-box"><h2 class="hf">Your cart is empty</h2><p style="color:var(--muted);margin:8px 0 22px">Explore the 50-book series or pick a Part bundle to get started.</p><a class="btn btn-primary" href="' + BASE + '/ebooks/">Browse Ebooks →</a></div>';
+        cartPage.innerHTML = '<div class="empty-box"><h2 class="hf">Your cart is empty</h2><p style="color:var(--muted);margin:8px 0 22px">Explore the 80-book series or pick a Part bundle to get started.</p><a class="btn btn-primary" href="' + BASE + '/ebooks/">Browse Ebooks →</a></div>';
         return;
       }
       var total = calcTotal(items);

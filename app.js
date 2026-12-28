@@ -219,7 +219,7 @@
   function orderRef(){
     try{
       var s = sessionStorage.getItem(REF_KEY);
-      if(s && /^RR-d{8}-[A-Z0-9]{4}$/.test(s)) return s;
+      if(s && /^RR-\d{8}-[A-Z0-9]{4}$/.test(s)) return s;
     }catch(e){}
     var day = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Manila', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()).replace(/-/g, '');
     var chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
@@ -314,17 +314,17 @@
     });
 
     function val(id){ var e = document.getElementById(id); return (e && e.value || '').trim(); }
-    function digitsPlus(s){ return String(s || '').trim().replace(/[s-()]/g, ''); }
-    function validEmail(s){ return /^[^s@]+@[^s@]+.[^s@]+$/.test(s); }
+    function digitsPlus(s){ return String(s || '').trim().replace(/[\s\-()]/g, ''); }
+    function validEmail(s){ return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s); }
     function emailsMatch(){
       var a = val('em'), b = val('em2');
       return !!a && !!b && a.toLowerCase() === b.toLowerCase();
     }
     function validMobile(raw){
       var s = digitsPlus(raw);
-      if(/^09d{9}$/.test(s)) return true;
-      if(/^+639d{9}$/.test(s)) return true;
-      if(/^+d{7,15}$/.test(s)) return true;
+      if(/^09\d{9}$/.test(s)) return true;
+      if(/^\+639\d{9}$/.test(s)) return true;
+      if(/^\+\d{7,15}$/.test(s)) return true;
       return false;
     }
     function setFileErr(t){
@@ -360,7 +360,7 @@
           checkReady();
           return;
         }
-        var extOk = /.(jpe?g|png|webp)$/i.test(fl.name || '');
+        var extOk = /\.(jpe?g|png|webp)$/i.test(fl.name || '');
         if(!ACCEPT[fl.type] && !extOk){
           fileOk = false;
           if(prev){ prev.hidden = true; prev.removeAttribute('src'); }
@@ -397,8 +397,7 @@
       if(foitems){
         foitems.value = items.map(function(it){
           return it.title + ' x' + (it.qty || 1) + ' (' + fmtPrice(it.price) + ')';
-        }).join('
-');
+        }).join('\n');
       }
       if(pwarn){
         if(!items.length){

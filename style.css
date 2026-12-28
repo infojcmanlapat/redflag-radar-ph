@@ -602,3 +602,5 @@ button{font:inherit;cursor:pointer}
   .paygrid,.fgrid{grid-template-columns:1fr}
   .qrwrap{max-width:260px;margin:0 auto}
 }
+
+[hidden]{display:none !important}

@@ -1,0 +1,162 @@
+{
+  "library_status": "syncing",
+  "library_note": "All 50 eBook titles and full synopses are syncing from the Redflag Radar Ph library. Lead titles for Parts 1–5 are previewed below.",
+  "bundle_50": {
+    "id": "bundle-complete-50",
+    "slug": "complete-50-book-bundle",
+    "title": "The Complete 50-Book Bundle",
+    "subtitle": "All 5 Parts — 50 Relationship Guides for Modern Filipinas",
+    "badge": "BEST VALUE",
+    "book_count": 50,
+    "price": null,
+    "formats": [
+      "PDF",
+      "ePub"
+    ],
+    "cover": "/img/covers/part1-the-bare-minimum-trap.jpg"
+  },
+  "parts": [
+    {
+      "part": 1,
+      "id": "bundle-part-1",
+      "slug": "part-1-spot-the-red-flags",
+      "badge": "PART 1",
+      "title": "Spot the Red Flags & “Bare Minimum” Men",
+      "book_count": 10,
+      "lead_book_slug": "the-bare-minimum-trap",
+      "lead_cover": "/img/covers/part1-the-bare-minimum-trap.jpg",
+      "price": null
+    },
+    {
+      "part": 2,
+      "id": "bundle-part-2",
+      "slug": "part-2-stop-being-his-rehab-center",
+      "badge": "PART 2",
+      "title": "Stop Being His Rehab Center & Second Mom",
+      "book_count": 10,
+      "lead_book_slug": "potential-vs-reality",
+      "lead_cover": "/img/covers/part2-potential-vs-reality.jpg",
+      "price": null
+    },
+    {
+      "part": 3,
+      "id": "bundle-part-3",
+      "slug": "part-3-recognizing-and-escaping-abuse",
+      "badge": "PART 3",
+      "title": "Recognizing & Escaping Abuse (Beyond the Physical)",
+      "book_count": 10,
+      "lead_book_slug": "talk-is-cheap-receipts-arent",
+      "lead_cover": "/img/covers/part3-talk-is-cheap-receipts-arent.jpg",
+      "price": null
+    },
+    {
+      "part": 4,
+      "id": "bundle-part-4",
+      "slug": "part-4-family-culture-and-conditioning",
+      "badge": "PART 4",
+      "title": "Family, Culture & Conditioning in the Philippines",
+      "book_count": 10,
+      "lead_book_slug": "the-provider-myth-vs-reality",
+      "lead_cover": "/img/covers/part4-the-provider-myth-vs-reality.jpg",
+      "price": null
+    },
+    {
+      "part": 5,
+      "id": "bundle-part-5",
+      "slug": "part-5-standards-vetting-and-protection",
+      "badge": "PART 5",
+      "title": "Standards, Vetting & Long-Term Protection",
+      "book_count": 10,
+      "lead_book_slug": "emotional-freeloaders",
+      "lead_cover": "/img/covers/part5-emotional-freeloaders.jpg",
+      "price": null
+    }
+  ],
+  "books": [
+    {
+      "id": "rr-p1-01",
+      "part": 1,
+      "number_in_part": 1,
+      "slug": "the-bare-minimum-trap",
+      "title": "The Bare Minimum Trap",
+      "author": "Gina Mateo",
+      "part_title": "Spot the Red Flags & “Bare Minimum” Men",
+      "cover": "/img/covers/part1-the-bare-minimum-trap.jpg",
+      "price": null,
+      "formats": [
+        "PDF",
+        "ePub"
+      ],
+      "synopsis": "",
+      "drive_file_id": ""
+    },
+    {
+      "id": "rr-p2-01",
+      "part": 2,
+      "number_in_part": 1,
+      "slug": "potential-vs-reality",
+      "title": "Potential vs. Reality",
+      "author": "Gina Mateo",
+      "part_title": "Stop Being His Rehab Center & Second Mom",
+      "cover": "/img/covers/part2-potential-vs-reality.jpg",
+      "price": null,
+      "formats": [
+        "PDF",
+        "ePub"
+      ],
+      "synopsis": "",
+      "drive_file_id": ""
+    },
+    {
+      "id": "rr-p3-01",
+      "part": 3,
+      "number_in_part": 1,
+      "slug": "talk-is-cheap-receipts-arent",
+      "title": "Talk Is Cheap, Receipts Aren’t",
+      "author": "Gina Mateo",
+      "part_title": "Recognizing & Escaping Abuse (Beyond the Physical)",
+      "cover": "/img/covers/part3-talk-is-cheap-receipts-arent.jpg",
+      "price": null,
+      "formats": [
+        "PDF",
+        "ePub"
+      ],
+      "synopsis": "",
+      "drive_file_id": ""
+    },
+    {
+      "id": "rr-p4-01",
+      "part": 4,
+      "number_in_part": 1,
+      "slug": "the-provider-myth-vs-reality",
+      "title": "The “Provider” Myth vs. Reality",
+      "author": "Gina Mateo",
+      "part_title": "Family, Culture & Conditioning in the Philippines",
+      "cover": "/img/covers/part4-the-provider-myth-vs-reality.jpg",
+      "price": null,
+      "formats": [
+        "PDF",
+        "ePub"
+      ],
+      "synopsis": "",
+      "drive_file_id": ""
+    },
+    {
+      "id": "rr-p5-01",
+      "part": 5,
+      "number_in_part": 1,
+      "slug": "emotional-freeloaders",
+      "title": "Emotional Freeloaders",
+      "author": "Gina Mateo",
+      "part_title": "Standards, Vetting & Long-Term Protection",
+      "cover": "/img/covers/part5-emotional-freeloaders.jpg",
+      "price": null,
+      "formats": [
+        "PDF",
+        "ePub"
+      ],
+      "synopsis": "",
+      "drive_file_id": ""
+    }
+  ]
+}

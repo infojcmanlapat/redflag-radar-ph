@@ -1,0 +1,45 @@
+{
+  "brand": "Redflag Radar Ph",
+  "tagline": "Dating • Relationships • Standards",
+  "author": "Gina Mateo",
+  "origin": "https://infojcmanlapat.github.io",
+  "base": "/redflag-radar-ph",
+  "description": "Practical, no-nonsense relationship eBooks for modern Filipinas who are tired of settling, done being the rehab center, and ready for healthier, more empowered relationships.",
+  "contact_email": "",
+  "form_endpoint": "https://redflag-radar-orders.netlify.app/",
+  "order_form_name": "redflagradar-order",
+  "currency": "PHP",
+  "currency_symbol": "₱",
+  "payment_methods": [
+    {
+      "id": "gcash",
+      "label": "GCash",
+      "qr_image": "/img/gcash-qr.jpg",
+      "note": "Transfer fees may apply.",
+      "account_name": ""
+    },
+    {
+      "id": "maya",
+      "label": "Maya",
+      "qr_image": "/img/maya-qr.jpg",
+      "note": "Transfer fees may apply.",
+      "account_name": ""
+    },
+    {
+      "id": "bpi",
+      "label": "BPI",
+      "qr_image": "/img/bpi-qr.png",
+      "note": "Transfer fees may apply.",
+      "account_name": ""
+    },
+    {
+      "id": "paypal",
+      "label": "PayPal",
+      "qr_image": "/img/paypal-qr.png",
+      "note": "Scan with the PayPal app. Good for buyers outside the Philippines.",
+      "account_name": "",
+      "open_url": "https://www.paypal.com/qrcodes/p2pqrc/JNJULPV8A9B8J",
+      "open_label": "Open in PayPal"
+    }
+  ]
+}

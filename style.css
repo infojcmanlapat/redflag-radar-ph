@@ -646,4 +646,26 @@ button{font:inherit;cursor:pointer}
   .cart-item-r{grid-column:2;flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap}
 }
 
+/* Selected Part bundle in catalog */
+.catalog-part-bundle{
+ display:flex;align-items:center;justify-content:space-between;gap:24px;
+ margin:0 0 26px;padding:20px 24px;border-radius:16px;
+ background:rgba(245,235,228,.85);border:1px solid var(--line-strong);
+}
+.catalog-part-kicker{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--burgundy)}
+.catalog-part-bundle h2{margin:3px 0;font-family:var(--font-display);font-size:23px;line-height:1.2;color:var(--ink)}
+.catalog-part-bundle p{margin:0;font-size:13.5px;color:var(--muted)}
+.catalog-part-buy{display:flex;align-items:center;gap:20px;flex-shrink:0}
+.catalog-part-price{font-size:21px;color:var(--burgundy)}
+@media(max-width:860px){
+ .catalog-part-bundle{flex-direction:column;align-items:stretch;gap:12px}
+ .catalog-part-buy{justify-content:space-between;flex-wrap:wrap;gap:12px}
+}
+@media(max-width:640px){
+ .catalog-part-bundle{padding:16px;margin-bottom:20px;gap:10px}
+ .catalog-part-bundle h2{font-size:20px}
+ .catalog-part-buy{flex-direction:column;align-items:stretch;gap:12px}
+ .catalog-part-buy .btn{width:100%;min-height:48px;padding:12px 14px;white-space:normal}
+}
+
 [hidden]{display:none !important}

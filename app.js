@@ -180,6 +180,9 @@
         c.hidden = !vis;
         if(vis) shown++;
       });
+      document.querySelectorAll('[data-catalog-bundle]').forEach(function(panel){
+        panel.hidden = panel.getAttribute('data-catalog-bundle') !== activePart;
+      });
       if(emptyEl) emptyEl.hidden = shown > 0;
       if(countEl) countEl.textContent = shown + (shown === 1 ? ' title shown' : ' titles shown');
     }

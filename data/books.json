@@ -12,11 +12,13 @@
     "badge": "BEST VALUE",
     "book_count": 80,
     "total_pages": 4013,
-    "price": null,
+    "price": 8999,
     "formats": [
       "PDF"
     ],
-    "cover": "/img/covers/book-01.jpg"
+    "cover": "/img/covers/book-01.jpg",
+    "christmas_price": 8999,
+    "regular_price": 11499
   },
   "parts": [
     {
@@ -29,7 +31,9 @@
       "total_pages": 556,
       "lead_book_slug": "the-bare-minimum-trap",
       "lead_cover": "/img/covers/book-01.jpg",
-      "price": null
+      "price": 1499,
+      "christmas_price": 1499,
+      "regular_price": 1899
     },
     {
       "part": 2,
@@ -41,7 +45,9 @@
       "total_pages": 517,
       "lead_book_slug": "partner-not-adoption",
       "lead_cover": "/img/covers/book-11.jpg",
-      "price": null
+      "price": 1299,
+      "christmas_price": 1299,
+      "regular_price": 1649
     },
     {
       "part": 3,
@@ -53,7 +59,9 @@
       "total_pages": 509,
       "lead_book_slug": "invisible-bruises",
       "lead_cover": "/img/covers/book-21.jpg",
-      "price": null
+      "price": 1499,
+      "christmas_price": 1499,
+      "regular_price": 1899
     },
     {
       "part": 4,
@@ -65,7 +73,9 @@
       "total_pages": 517,
       "lead_book_slug": "unlearning-tiis-ganda",
       "lead_cover": "/img/covers/book-31.jpg",
-      "price": null
+      "price": 1399,
+      "christmas_price": 1399,
+      "regular_price": 1749
     },
     {
       "part": 5,
@@ -77,7 +87,9 @@
       "total_pages": 522,
       "lead_book_slug": "the-90-day-vetting-playbook",
       "lead_cover": "/img/covers/book-41.jpg",
-      "price": null
+      "price": 1299,
+      "christmas_price": 1299,
+      "regular_price": 1649
     },
     {
       "part": 6,
@@ -89,7 +101,9 @@
       "total_pages": 476,
       "lead_book_slug": "the-just-a-friend-playbook",
       "lead_cover": "/img/covers/book-51.jpg",
-      "price": null
+      "price": 1499,
+      "christmas_price": 1499,
+      "regular_price": 1899
     },
     {
       "part": 7,
@@ -101,7 +115,9 @@
       "total_pages": 464,
       "lead_book_slug": "the-60-day-no-contact-blueprint",
       "lead_cover": "/img/covers/book-61.jpg",
-      "price": null
+      "price": 1399,
+      "christmas_price": 1399,
+      "regular_price": 1749
     },
     {
       "part": 8,
@@ -113,7 +129,9 @@
       "total_pages": 452,
       "lead_book_slug": "green-flags-you-might-be-overlooking",
       "lead_cover": "/img/covers/book-71.jpg",
-      "price": null
+      "price": 1199,
+      "christmas_price": 1199,
+      "regular_price": 1499
     }
   ],
   "books": [
@@ -130,7 +148,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 399,
       "cover": "/img/covers/book-01.jpg",
       "short_blurb": "A plain-English guide for women who are told a man is \"good enough\" because he does not cheat or yell, yet feel lonely and exhausted from carrying the whole relationship.",
       "synopsis": "A relationship does not have to be violent or scandalous to slowly hollow a woman out. This book names the Bare Minimum Trap: a partner who does just enough to avoid being called a villain, while she plans every date, smooths over every disappointment and starts every hard conversation. It explains how low effort hides behind basic decency, and why the \"at least he is faithful\" mindset keeps capable women settling.\n\nThe chapters trace how low effort drains peace day by day, how basic decency gets confused with real devotion, and how the fear of seeming demanding pushes women into the \"low-maintenance\" role. Later chapters cover how bare minimum men deflect accountability, how to measure effort against convenience, and the three quiet leaks of money, time and emotional labor. The book closes with how to have the standards conversation without begging, and how to walk away from \"good enough\" to protect your peace.",
@@ -142,7 +160,9 @@
         "How to raise your standards calmly, without begging or over-explaining"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Bare Minimum Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Filipina women in the Philippines and overseas who feel drained by a \"good enough\" partner, and women who want to spot low effort early before investing years."
+      "who_its_for": "Filipina women in the Philippines and overseas who feel drained by a \"good enough\" partner, and women who want to spot low effort early before investing years.",
+      "christmas_price": 399,
+      "regular_price": 499
     },
     {
       "number": 2,
@@ -157,7 +177,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-02.jpg",
       "short_blurb": "A clear guide to seeing the difference between the man someone could become and the man he is right now, so hope stops costing you years.",
       "synopsis": "Many capable women fall in love with a blueprint: the career he will start, the plans he will finish, the partner he promises to become. This book explains the fantasy trap of dating potential instead of actions, and why \"he has potential\" can keep a woman waiting long after the evidence says otherwise.\n\nIt separates a rough season from a permanent pattern, and decodes future-faking, where \"someday\" is used to buy silence today. It counts the hidden cost of waiting in time, money and self-trust, and shows how women end up as an unpaid life coach, cheerleader and safety net. The evidence standard teaches how to read a man's track record over 90 days, the sunk cost fallacy explains why years already invested are not a reason to waste more, and the closing chapters show how to step back and choose a partner who already matches your reality.",
@@ -169,7 +189,9 @@
         "Why years already invested should not decide your next five"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Potential vs. Reality Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women who keep hoping a partner will change, women who have spent years supporting a man's plans, and anyone who wants to choose based on actions instead of promises."
+      "who_its_for": "Women who keep hoping a partner will change, women who have spent years supporting a man's plans, and anyone who wants to choose based on actions instead of promises.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 3,
@@ -184,7 +206,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-03.jpg",
       "short_blurb": "A practical guide to measuring a man by what he does, not by what he says, with clear ways to spot empty promises, future-faking and apology theater.",
       "synopsis": "Sweet words are easy to give and hard to question. This book explains why sweet words work so well, even on smart women, and introduces the receipt rule: measure a man by his calendar, his wallet and his follow-through.\n\nIt covers future-faking, the \"I'm working on it\" loop of plans with no deadlines, apology theater where \"I'm sorry\" works as a reset button, and crisis charm, where he only steps up when you are leaving. It decodes excuses such as \"I forgot,\" \"I was going to\" and \"You know how I feel,\" and shows how to stop filling in the blanks for him. The final chapters teach how to hold the line without turning into a nag or a detective, and how to choose men with a track record.",
@@ -196,7 +218,9 @@
         "How to hold your standard without nagging or investigating"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag quick reference on empty talk vs. real receipts, the Receipts Reality Check Scorecard, and a 30-Day Standards Reset.",
-      "who_its_for": "Women tired of promises that never turn into action, and daters who want a simple way to judge follow-through early."
+      "who_its_for": "Women tired of promises that never turn into action, and daters who want a simple way to judge follow-through early.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 4,
@@ -211,7 +235,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-04.jpg",
       "short_blurb": "A grounded look at what real provision means, beyond the label, including stability, planning, emotional support and practical effort.",
       "synopsis": "Many men claim the provider label, and far fewer live it. This book unpacks that label and describes financial provision beyond flash: stability, planning and keeping promises. It also warns about the control trap, when money comes with strings, guilt or silence.\n\nThe middle chapters cover emotional provision, the pillar almost everyone forgets, and the 50/50 trap, when \"equal\" actually means she carries everything. They also show how to spot the \"big talker\" with empty pockets, how to protect your own financial independence while letting a good man show up, and how to talk about money without shame or sounding \"materialistic.\" The book ends with practical provision through effort and logistics, and with choosing a builder, not a dependent.",
@@ -223,7 +247,9 @@
         "How to keep your independence while building a partnership"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag quick reference on the provider myth vs. provider reality, the Provision & Partnership Audit Scorecard, and a 30-Day Standards Reset.",
-      "who_its_for": "Women deciding what they want from a partner financially and emotionally, and women who want to protect their independence while building a shared future."
+      "who_its_for": "Women deciding what they want from a partner financially and emotionally, and women who want to protect their independence while building a shared future.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 5,
@@ -238,7 +264,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-05.jpg",
       "short_blurb": "A guide for women who have become the unpaid therapist and life coach in their relationship, and want to support a partner without managing his mind.",
       "synopsis": "Some relationships quietly turn into a free counseling service. This book describes what an emotional freeloader looks like and draws the line between supporting a partner and managing his mind. It covers the unpaid therapist trap of trauma-dumping without taking action, and the unpaid life coach role of carrying his career, habits and ambition.\n\nIt compares emotional dumping with emotional reciprocity, explains why good women fall into the fixer role, and lists early red flags in the first 90 days of dating. Later chapters cover the guilt trips that appear when you stop being his crutch, how to step down as his therapist without losing your kindness, and how to choose a man who regulates himself and shows up for you.",
@@ -250,7 +276,9 @@
         "How to step back kindly and choose a partner who shows up for you"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Self-Audit Scorecard \"Partner or Unpaid Therapist?\", and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women who feel emotionally drained by a partner's constant crises, and women who want mutual emotional support instead of a one-way role."
+      "who_its_for": "Women who feel emotionally drained by a partner's constant crises, and women who want mutual emotional support instead of a one-way role.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 6,
@@ -265,7 +293,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 399,
       "cover": "/img/covers/book-06.jpg",
       "short_blurb": "A clear guide to spotting men whose big dreams turn into debt, free rides and borrowing from you, and to protecting your money, credit and name.",
       "synopsis": "A financial parasite rarely announces himself. He often arrives with confidence and endless \"hustle talk.\" This book defines what a financial parasite is, and what he is not, and explains the hustle talk illusion of big dreams, empty pockets and zero receipts.\n\nIt follows the slow creep from splitting dinner to paying his rent, the emergency theater of manufactured crises and urgent \"loans,\" and the financial drain cycle. It explains weaponized generosity, where your kindness is used against you, and covers protecting your credit, accounts and name, plus financial vetting in the first 90 days. The closing chapters show how to say no, stop subsidizing and recover, and what a financially responsible partner looks like.",
@@ -277,7 +305,9 @@
         "How to say no and stop subsidizing a partner"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Self-Audit Scorecard \"Partner or Living Off You?\", and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women who keep paying for a partner's lifestyle, debts or emergencies, and women who want to vet a man's money habits early."
+      "who_its_for": "Women who keep paying for a partner's lifestyle, debts or emergencies, and women who want to vet a man's money habits early.",
+      "christmas_price": 399,
+      "regular_price": 499
     },
     {
       "number": 7,
@@ -292,7 +322,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-07.jpg",
       "short_blurb": "A practical guide to the pattern where a capable man suddenly \"doesn't know how\" to handle chores, care and responsibilities, leaving you to do it all.",
       "synopsis": "He can handle his job and plan a trip with friends, yet turns helpless when a chore, a bill or your feelings are involved. This book defines weaponized incompetence and what it is not, and introduces the selective competence tell: the tasks he manages well when they matter to him.\n\nIt covers the domestic disappearing act, the mental load tax, emotional incompetence (\"I'm just bad at feelings\"), the botched job strategy, and flattery used as a trap (\"You're just so much better at this than me\"). It explains why good women fall into the rescue habit, teaches the competence boundary that stops the takeover, and shows how to watch his response to tell partner potential from a permanent project.",
@@ -304,7 +334,9 @@
         "How to set a competence boundary and read his response"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, a Self-Audit Scorecard with scoring tiers, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women who end up doing everything at home or in the relationship, and women who want a partner who shares responsibility."
+      "who_its_for": "Women who end up doing everything at home or in the relationship, and women who want a partner who shares responsibility.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 8,
@@ -319,7 +351,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-08.jpg",
       "short_blurb": "A guide to telling a loud, intense beginning apart from steady, reliable effort, so you can choose peace over fireworks.",
       "synopsis": "In the first weeks he texts every morning and talks about forever. Months later, you are waiting for a basic reply. This book explains why intensity is not intimacy, describes the anatomy of a love-bombing phase, and shows the drop-off that comes when the audition ends.\n\nIt explains why intermittent effort feels so addictive, and describes what real consistency looks like in everyday life. It covers the stress test of time and inconvenience, how to measure words, gestures and patterns, and how to set a healthy pace without playing games. The 90-day consistency audit helps you review the pattern, and the final chapter is about choosing peace over fireworks.",
@@ -331,7 +363,9 @@
         "How to run a 90-day consistency audit"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, a Self-Audit Scorecard with scoring tiers, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women confused by a relationship that started intensely and then faded, and daters who want to judge steady effort over time."
+      "who_its_for": "Women confused by a relationship that started intensely and then faded, and daters who want to judge steady effort over time.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 9,
@@ -346,7 +380,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 399,
       "cover": "/img/covers/book-09.jpg",
       "short_blurb": "A guide to telling real career demands apart from strategic busyness, including texting gaps, last-minute plans and \"wait until my life settles down.\"",
       "synopsis": "Being busy can be real, and it can also be a convenient excuse. This book explains why hardworking Filipina women often fall hardest for the \"busy\" excuse, and separates real career hustle from strategic busyness.\n\nIt decodes the texting gap, including delayed replies, being left on seen and midnight check-ins, and looks at last-minute plans and the \"squeeze-in\" calendar. It covers the long-distance and overseas worker reality, men who are only \"too busy\" for emotional labor and relationship talks, and the \"wait until my life settles down\" illusion. Later chapters show how to stop over-functioning to make room for his schedule, how to use a 14-day reality test to observe patterns without chasing or nagging, and how to make space for a man who shows up.",
@@ -358,7 +392,9 @@
         "How to observe patterns for 14 days without chasing"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, a Self-Audit Scorecard and checklist worksheet, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women who keep hearing that he is \"too busy,\" including women in long-distance or overseas relationships, and anyone who wants to see whether effort matches words."
+      "who_its_for": "Women who keep hearing that he is \"too busy,\" including women in long-distance or overseas relationships, and anyone who wants to see whether effort matches words.",
+      "christmas_price": 399,
+      "regular_price": 499
     },
     {
       "number": 10,
@@ -373,7 +409,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 399,
       "cover": "/img/covers/book-10.jpg",
       "short_blurb": "A guide to understanding breadcrumbing and \"no labels\" situationships, having the clarity conversation, and moving toward mutual, clear commitment.",
       "synopsis": "A situationship can give you just enough attention to keep you invested, without the commitment you want. This book explains what breadcrumbing and situationships are and why they hurt so much, and translates the \"no labels\" sales pitch into what he often means.\n\nIt maps the breadcrumb cycle of warm, distant, almost gone, then suddenly sweet, and looks at giving girlfriend benefits on a \"just talking\" contract. It covers family pressure, social optics and the quiet shame of having no label, long-distance situationships and overseas emotional anchors, and the \"cool girl\" trap of pretending you don't care. Later chapters show how to have the clarity conversation without begging or issuing empty threats, how to detach from situationship withdrawal without relapsing, and how to date with standards toward mutual, clear commitment.",
@@ -385,7 +421,9 @@
         "How to detach and date toward clear, mutual commitment"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, a Self-Audit Scorecard and checklist worksheet, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women stuck in a \"no labels\" arrangement, women tired of breadcrumbing, and anyone who wants clarity and commitment instead of ambiguity."
+      "who_its_for": "Women stuck in a \"no labels\" arrangement, women tired of breadcrumbing, and anyone who wants clarity and commitment instead of ambiguity.",
+      "christmas_price": 399,
+      "regular_price": 499
     },
     {
       "number": 11,
@@ -400,7 +438,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-11.jpg",
       "short_blurb": "A guide for women who feel more like a mother than a girlfriend, showing how romance turns into parenting and how to choose an adult partner.",
       "synopsis": "When you remind him about everything, cover his shortfalls and manage his moods, the relationship can start to feel like raising a grown man. This book explains the invisible adoption papers: how romance turns into parenting, and why capable women fall into the caretaker role.\n\nIt lays out the caretaker vs. partner spectrum, from support to enabling, and looks at daily life management, financial parenting and emotional parenting. It examines the competence myth, why he forgets with you what he knows at work, and the intimacy killer, why you cannot desire someone you parent. The closing chapters show how to step out of the mother role without starting a war, and what true mutual adulthood looks like.",
@@ -412,7 +450,9 @@
         "How to step out of the mother role and choose an adult partner"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison of parenting vs. partnering, and a 15-item self-audit, \"Partner or Unpaid Guardian?\"",
-      "who_its_for": "Women who feel like their partner's mother, and women who want a relationship between two responsible adults."
+      "who_its_for": "Women who feel like their partner's mother, and women who want a relationship between two responsible adults.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 12,
@@ -427,7 +467,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-12.jpg",
       "short_blurb": "A guide to understanding why chaos can feel like chemistry, and how to stop trying to fix men who are not ready to change.",
       "synopsis": "Some women keep meeting men who need saving, and feel chosen because they are the one who understands him. This book explains the anatomy of the savior complex and why brokenness hooks you, and separates trauma from compatibility, showing how wounded stories can create false intimacy.\n\nIt maps the rescue cycle and the emotional roller coaster, and examines the \"only I understand him\" illusion. It looks at cultural and family roots around faith and patience, and why fixing a man breeds resentment instead of respect. Later chapters separate healthy compassion from codependent rescuing, explain why stability can feel \"boring,\" and show how to step off the rehab roster and choose a whole man who is emotionally ready.",
@@ -439,7 +479,9 @@
         "What emotional readiness looks like in a partner"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison of project men vs. ready partners, and a 15-item self-audit, \"Loving Him or Trying to Save Him?\"",
-      "who_its_for": "Women drawn to men who need fixing, and women who want to move from rescuing toward calm, mutual love."
+      "who_its_for": "Women drawn to men who need fixing, and women who want to move from rescuing toward calm, mutual love.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 13,
@@ -454,7 +496,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-13.jpg",
       "short_blurb": "A respectful guide to telling a loving son apart from a man whose mother still decides for the couple, and to setting calm boundaries.",
       "synopsis": "Respecting his mother is healthy. Having her approve every decision in your relationship is not. This book draws the cultural line between filial respect and unhealthy enmeshment, and describes the invisible third seat, when every decision needs her approval.\n\nIt covers the loyalty triangle, private lives made public when he reports arguments and finances, financial enmeshment, and holiday, living and parenting politics. It explains the \"don't make my mom sad\" shield and scapegoating, and argues that the real problem is not his mother but his missing backbone. The closing chapters show how to set calm, respectful boundaries without looking disrespectful, and how to build a team-first partnership with healthy family integration.",
@@ -466,7 +508,9 @@
         "How to set respectful boundaries and build a team-first partnership"
       ],
       "inside": "10 chapters and a Red Flag vs. Green Flag comparison of an enmeshed son vs. a respectful grown son.",
-      "who_its_for": "Women whose partner's mother strongly influences the relationship, and couples who want to honor family while protecting their own decisions."
+      "who_its_for": "Women whose partner's mother strongly influences the relationship, and couples who want to honor family while protecting their own decisions.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 14,
@@ -481,7 +525,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 249,
       "cover": "/img/covers/book-14.jpg",
       "short_blurb": "A guide to stepping down as the permanent cleanup crew for a man who keeps creating messes, and to letting consequences do their work.",
       "synopsis": "Every time you bail him out of an avoidable mess, you pay the price and he learns nothing. This book describes the cleanup crew syndrome, how one rescue becomes a lifestyle, and explains why consequences are the best teacher and cushioning them backfires.\n\nIt maps the bailout cycle and covers financial bailouts such as loans and overdue bills, social and reputation bailouts where you make excuses to family and bosses, and emotional and crisis bailouts. It explains the guilt weapon, how mess-makers turn your \"no\" into a crime, and how to hold your ground when things get uncomfortable. The final chapters help you tell when he actually learns from when he hunts for a new rescuer, and describe choosing a man who cleans up his own life.",
@@ -493,7 +537,9 @@
         "How to tell real change from a search for a new rescuer"
       ],
       "inside": "10 chapters and a Red Flag vs. Green Flag comparison of a chronic mess-maker vs. an accountable adult.",
-      "who_its_for": "Women who keep rescuing a partner from his own mistakes, and women who want a partner who takes responsibility."
+      "who_its_for": "Women who keep rescuing a partner from his own mistakes, and women who want a partner who takes responsibility.",
+      "christmas_price": 249,
+      "regular_price": 319
     },
     {
       "number": 15,
@@ -508,7 +554,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-15.jpg",
       "short_blurb": "A guide for women praised for enduring everything, showing why quiet suffering is not proof of love and how to choose mutual care instead.",
       "synopsis": "Suffering quietly was never proof of love. This book describes what the martyr syndrome looks like in modern relationships, and how good daughters are trained to confuse endurance with devotion.\n\nIt covers the hidden cost of always being \"the understanding one,\" and separates healthy care from self-erasure. It explains why your sacrifice can make him more comfortable, not more grateful, and looks at the OFW and breadwinner martyr trap of carrying a grown man across time zones. Later chapters address resentment in disguise, stopping the invisible rescue, speaking up without apologizing for having needs, and choosing mutual love over one-sided endurance.",
@@ -520,7 +566,9 @@
         "How to speak up for your needs and choose mutual love"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Martyr Syndrome 15-item Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women who are always \"the understanding one,\" OFWs and breadwinners carrying a partner, and women ready to stop treating suffering as a badge of honor."
+      "who_its_for": "Women who are always \"the understanding one,\" OFWs and breadwinners carrying a partner, and women ready to stop treating suffering as a badge of honor.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 16,
@@ -535,7 +583,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-16.jpg",
       "short_blurb": "A calm playbook for answering guilt trips such as \"Don't you trust me?\" and \"Your standards are too high\" without shrinking your boundaries.",
       "synopsis": "Setting a basic standard can suddenly make you feel like the villain. This book explains how guilt-tripping works by turning a reasonable boundary into his personal injury, and decodes \"Don't you trust me?\" when his own behavior created the doubt.\n\nIt covers answering \"Your standards are too high,\" the \"after everything I've done for you\" trap, and non-verbal guilt-tripping through silent treatments, heavy sighs and victimhood. It looks at financial and OFW guilt trips such as \"You've changed since you started earning more,\" and why kind, empathetic Filipina women fold quickly under guilt. The calm anchor technique helps you stay grounded when he flips the script, and a word-for-word playbook covers ten common guilt-trip lines.",
@@ -547,7 +595,9 @@
         "Word-for-word responses to ten common guilt-trip lines"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Guilt-Tripping 101 15-item Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women who feel guilty every time they set a boundary, and women who want calm words ready when a partner flips the script."
+      "who_its_for": "Women who feel guilty every time they set a boundary, and women who want calm words ready when a partner flips the script.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 17,
@@ -562,7 +612,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-17.jpg",
       "short_blurb": "A practical audit of the invisible work of planning, remembering and worrying, and a path to a shared life where both adults carry the weight.",
       "synopsis": "You can feel exhausted even on days when you \"didn't do anything heavy,\" because the mental load is real work. This book explains what the mental load is, why \"just ask me and I'll help\" still leaves the job with you, and describes the three stages of ownership: noticing, planning and executing.\n\nIt looks at the relationship project manager role of carrying dates, birthdays, family ties and repairs, and the household mental load of groceries, bills and chores. It covers the OFW and long-distance mental load of managing two lives across time zones, and how overload kills romance, rest and connection. Later chapters show how to run an honest mental load audit together, how to hand over full ownership without micromanaging, and how to design a shared life where both adults carry the weight.",
@@ -574,7 +624,9 @@
         "How to hand over ownership and share the weight"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Mental Load Audit 15-item Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women who plan and remember everything for the relationship or household, including OFWs managing life across time zones, and couples who want a fairer split."
+      "who_its_for": "Women who plan and remember everything for the relationship or household, including OFWs managing life across time zones, and couples who want a fairer split.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 18,
@@ -589,7 +641,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-18.jpg",
       "short_blurb": "A guide for driven women partnered with a man who has little drive for a shared future, with a 90-day initiative test and a calm way to talk about the future.",
       "synopsis": "When one partner carries the whole vision, the future can feel heavy. This book describes what the ambition gap looks like, why driven Filipina women can attract stagnant men, and questions the myth that \"he just needs time and encouragement.\"\n\nIt covers when your ambition threatens his comfort, the overseas and long-distance ambition gap, and the hidden cost of being the only planner. It shows how to stop acting as his career coach, alarm clock and life manager, and introduces the 90-day initiative test, which watches actions instead of promises. The closing chapters cover having the future conversation without nagging or empty threats, and choosing your future without guilt.",
@@ -601,7 +653,9 @@
         "How to talk about the future without nagging"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Ambition Gap Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Driven women whose partner shows little initiative, including women in overseas or long-distance relationships, and anyone planning a shared future."
+      "who_its_for": "Driven women whose partner shows little initiative, including women in overseas or long-distance relationships, and anyone planning a shared future.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 19,
@@ -616,7 +670,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-19.jpg",
       "short_blurb": "A clear-eyed look at the social media \"soft life,\" the hidden cost of \"let me take care of everything,\" and how to build real stability on your own terms.",
       "synopsis": "The soft life looks effortless online, but it has a cost. This book compares what social media calls the \"soft life\" with what it actually costs, and reveals the hidden invoice behind \"let me take care of everything.\"\n\nIt shows how to spot transactional generosity before you accept the gift, and why exhausted Filipina women can be vulnerable to the rescue fantasy. It sets out five non-negotiable pillars of real stability, and explains how to date generous men without losing your leverage. It covers cross-cultural, older-partner and long-distance \"soft life\" traps, protecting your peace when family expects you to marry for rescue, building your own soft life from where you are today, and choosing a partner who adds to your peace instead of buying your silence.",
@@ -628,7 +682,9 @@
         "How to build your own stability and choose a partner who adds to your peace"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Stability & Independence Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women drawn to the idea of being fully taken care of, women facing family pressure to marry for security, and anyone who wants stability without being used."
+      "who_its_for": "Women drawn to the idea of being fully taken care of, women facing family pressure to marry for security, and anyone who wants stability without being used.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 20,
@@ -643,7 +699,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 399,
       "cover": "/img/covers/book-20.jpg",
       "short_blurb": "A warm, practical guide to saying no in one calm sentence, holding boundaries through pushback, and staying kind without people-pleasing.",
       "synopsis": "Kindness does not require saying yes to everything. This book draws the clean line between kindness and people-pleasing, and explains why Filipina women are trained to over-explain and apologize.\n\nIt describes the anatomy of a real boundary and shows how to stop writing the essay and say \"no\" in one calm sentence. It covers handling pushback, pouting and guilt trips without folding, and boundaries in romance around time, texts, intimacy and emotional access. It also covers boundaries with family and overseas expectations, at work, and with friends who only call in crisis, plus how to sit through the discomfort of disappointing someone and stay warm, open and kind behind strong doors.",
@@ -655,7 +711,9 @@
         "How to set boundaries in romance, family, work and friendships"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Kind-Woman Boundaries Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Kind women who over-explain or apologize when they say no, and women who want strong boundaries without losing their warmth."
+      "who_its_for": "Kind women who over-explain or apologize when they say no, and women who want strong boundaries without losing their warmth.",
+      "christmas_price": 399,
+      "regular_price": 499
     },
     {
       "number": 21,
@@ -670,7 +728,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-21.jpg",
       "short_blurb": "A guide to recognizing emotional and psychological abuse that leaves no physical marks, and to trusting your own experience when nobody else sees the damage.",
       "synopsis": "When nobody sees the damage, it is easy to doubt that it counts. This book explains what emotional and psychological abuse looks like, and why \"at least he doesn't hit me\" keeps good women trapped.\n\nIt describes the slow boil, how warmth turns into criticism and contempt, and covers silent treatment, stonewalling and withholding affection as punishment. It looks at guilt-tripping, martyrdom and weaponized victimhood, and at micro-belittling through jokes, sighs, eye-rolls and \"constructive\" cruelty. Later chapters address cultural pressure and suffering in silence, long-distance and OFW emotional abuse, documenting reality so you can trust your memory, and choosing safety, support and your own peace.",
@@ -682,7 +740,9 @@
         "How to choose safety and support"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Invisible Bruises 15-item Self-Audit Scorecard, and a 30-Day Clarity & Safety Action Plan.",
-      "who_its_for": "Women who feel hurt in ways others cannot see, and women who want to understand emotional abuse and find support."
+      "who_its_for": "Women who feel hurt in ways others cannot see, and women who want to understand emotional abuse and find support.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 22,
@@ -697,7 +757,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 399,
       "cover": "/img/covers/book-22.jpg",
       "short_blurb": "A plain-English guide to the phrases that rewrite your reality, and to anchoring your memory and rebuilding self-trust after gaslighting.",
       "synopsis": "When you start doubting your own eyes and ears, it helps to have words for what is happening. This book explains what gaslighting is and what it is not, and decodes the classic phrases that rewrite your reality.\n\nIt covers memory distortion such as \"I never said that,\" tone policing and pathologizing your emotions, and DARVO: deny, attack, and reverse victim and offender. It looks at subtle everyday gaslighting in Filipino and OFW relationships, and at triangulation, when he recruits bystanders. It explains why smart, accomplished women can fall into the self-doubt spiral, and shows how to anchor your reality with logs, witnesses and gray-rock responses, then rebuild self-trust.",
@@ -709,7 +769,9 @@
         "How to rebuild self-trust after gaslighting"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Gaslighting Unmasked 15-item Self-Audit Scorecard, and a 30-Day Clarity & Safety Action Plan.",
-      "who_its_for": "Women who have started doubting their own memory or judgment in a relationship, and anyone who wants to understand gaslighting clearly."
+      "who_its_for": "Women who have started doubting their own memory or judgment in a relationship, and anyone who wants to understand gaslighting clearly.",
+      "christmas_price": 399,
+      "regular_price": 499
     },
     {
       "number": 23,
@@ -724,7 +786,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-23.jpg",
       "short_blurb": "A guide to recognizing explosive anger, intimidation and the apology cycle as early warnings, and to planning for safety.",
       "synopsis": "\"He only hit the wall\" is never just about the wall. This book challenges the myth of \"losing control\" and explains why explosive anger is often selective.\n\nIt covers wall-punching, door-slamming and physical intimidation, road rage and reckless driving, and temper tantrums that ruin special days. It describes the apology-and-honeymoon trap of tears, gifts and empty promises, and how living with a volatile partner affects the nervous system. It examines cultural excuses about \"hot tempers,\" stress and alcohol, and long-distance and OFW rage across borders. The closing chapters separate de-escalation in the moment from long-term safety planning, and focus on stepping out of the anger cycle safely.",
@@ -736,7 +798,9 @@
         "The difference between calming a moment and planning for long-term safety"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Anger Cycle 15-item Self-Audit Scorecard, and a 30-Day Clarity & Safety Action Plan.",
-      "who_its_for": "Women living with a partner's explosive anger or intimidation, and women who want to recognize early warnings and plan for safety."
+      "who_its_for": "Women living with a partner's explosive anger or intimidation, and women who want to recognize early warnings and plan for safety.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 24,
@@ -751,7 +815,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-24.jpg",
       "short_blurb": "A guide to recognizing when \"I just want to make sure you're safe\" becomes control through phones, passwords, tracking and social media policing.",
       "synopsis": "Care and control can sound alike at first. This book separates privacy from secrecy and explains why healthy adults deserve closed doors.\n\nIt covers phone checks, password demands and \"nothing to hide,\" location tracking, AirTags and live check-ins, and social media policing of photos, friends, likes and followers. It looks at text bombing, read receipts and instant-reply punishment, and separates jealous \"protection\" from real care. It covers digital control in long-distance and OFW relationships, and spyware, shared cloud accounts and hidden digital leashes. A calm 7-step digital safety audit helps you review your situation, and the final chapter describes relationships rooted in trust.",
@@ -763,7 +827,9 @@
         "How to run a calm 7-step digital safety audit"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Digital Control 15-item Self-Audit Scorecard, and a 30-Day Clarity & Safety Action Plan.",
-      "who_its_for": "Women whose partner checks their phone, tracks their location or polices their social media, including in long-distance relationships."
+      "who_its_for": "Women whose partner checks their phone, tracks their location or polices their social media, including in long-distance relationships.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 25,
@@ -778,7 +844,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-25.jpg",
       "short_blurb": "A guide to recognizing how a partner can slowly cut you off from family, friends and support, and to rebuilding those bridges safely.",
       "synopsis": "Isolation rarely starts with a locked door. This book explains how a woman's world can quietly shrink to one person, starting with the \"us against the world\" illusion.\n\nIt covers planting poison about family and closest friends, the punishment tax that makes every outing exhausting, and geographic and overseas isolation far from home. It looks at digital isolation through shrinking group chats and social circles, and at shame as a silencer. Later chapters help you test the walls by separating healthy privacy from controlling isolation, rebuild your bridges quietly and safely, and leave an isolated relationship without doing it alone.",
@@ -790,7 +856,9 @@
         "How to reconnect with support safely"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Isolation Self-Audit Scorecard, and a 30-Day Reconnection & Safety Action Plan.",
-      "who_its_for": "Women who have lost touch with family or friends during a relationship, including women living far from home, and anyone rebuilding their support system."
+      "who_its_for": "Women who have lost touch with family or friends during a relationship, including women living far from home, and anyone rebuilding their support system.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 26,
@@ -805,7 +873,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-26.jpg",
       "short_blurb": "A guide to recognizing financial control hidden behind \"I will take care of everything,\" and to quietly rebuilding financial independence.",
       "synopsis": "\"I will take care of everything\" can sound loving, and quietly become a cage. This book explains what financial abuse looks like, even when you earn well, and separates the \"traditional provider\" disguise from true generosity.\n\nIt covers career sabotage, controlling the accounts through allowances, receipts and hidden finances, and coerced debt and exploited credit through loans, cards and co-signing. It looks at the OFW remittance trap, and at financial guilt-tripping and the \"we are one\" manipulation. Later chapters compare healthy shared budgeting with financial control, show how to quietly rebuild financial independence and a safety fund, and cover leaving a financially controlling relationship without losing your future.",
@@ -817,7 +885,9 @@
         "How to rebuild financial independence and a safety fund"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Financial Control Self-Audit Scorecard, and a 30-Day Financial Clarity & Safety Action Plan.",
-      "who_its_for": "Women whose partner controls their money, work or spending, including OFWs whose remittances disappear, and women planning to regain financial independence."
+      "who_its_for": "Women whose partner controls their money, work or spending, including OFWs whose remittances disappear, and women planning to regain financial independence.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 27,
@@ -832,7 +902,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-27.jpg",
       "short_blurb": "A guide for women whose partner is charming in public and cruel in private, with calm ways to document reality and find safe support.",
       "synopsis": "\"But he seems so nice!\" can be one of the loneliest sentences to hear. This book describes the split-screen partner who performs for everyone except you, and how he wins over family, church and friends first.\n\nIt covers the car-ride switch, when his face changes the moment the door closes, reactive abuse that provokes you in private so you look unstable in public, and smear campaigns that start before you speak up. It explains why nobody believes you and why you may start doubting yourself, and looks at the double bind of image, family pride and overseas distance for Filipina women. Later chapters show how to document your reality calmly, find safe witnesses who do not fall for the performance, and walk away even when others still applaud him.",
@@ -844,7 +914,9 @@
         "How to find safe support and make your own decision"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Two-Faced Partner Self-Audit Scorecard, and a 30-Day Reality & Self-Trust Action Plan.",
-      "who_its_for": "Women whose partner's public image hides private cruelty, and women who feel unheard when they try to explain what happens behind closed doors."
+      "who_its_for": "Women whose partner's public image hides private cruelty, and women who feel unheard when they try to explain what happens behind closed doors.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 28,
@@ -859,7 +931,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 399,
       "cover": "/img/covers/book-28.jpg",
       "short_blurb": "A guide to understanding why leaving someone who hurts you can feel harder than leaving someone kind, and how to break the hot-and-cold cycle.",
       "synopsis": "Leaving someone who hurts you can feel harder than leaving someone kind. This book explains what a trauma bond is and what it is not, and describes the hot-and-cold loop, where unpredictability feels like chemistry.\n\nIt covers mistaking anxiety for passion and peace for boredom, and the relief trap, where making up feels better than being treated well. It looks at how loyalty and patience can be used in toxic cycles, and at long-distance and OFW trauma bonds. It sets out seven structural differences between a trauma bond and true love, explains withdrawal symptoms when you pull away, and offers practical steps to detach without going back and rebuild trust in calm, consistent love.",
@@ -871,7 +943,9 @@
         "How to detach and rebuild trust in calm love"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Trauma Bond Self-Audit Scorecard, and a 30-Day Cycle-Breaking Action Plan.",
-      "who_its_for": "Women who keep returning to a hot-and-cold relationship, including in long-distance relationships, and women learning to trust calm love."
+      "who_its_for": "Women who keep returning to a hot-and-cold relationship, including in long-distance relationships, and women learning to trust calm love.",
+      "christmas_price": 399,
+      "regular_price": 499
     },
     {
       "number": 29,
@@ -886,7 +960,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-29.jpg",
       "short_blurb": "A plain-English guide to DARVO and fake apologies, with scripts for staying grounded when a conversation flips the blame onto you.",
       "synopsis": "You can walk into a conversation hurt and walk out apologizing. This book explains what DARVO means in plain English and walks through its three stages: denial and minimization, attacking your tone, character or timing, and reversing victim and offender.\n\nIt describes seven classic fake apologies and what each one means, and looks at tone policing and why \"being nice\" can trap Filipina women. It covers fake apologies in long-distance and OFW relationships, and describes what a real, accountable apology looks like. Word-for-word scripts help you stay grounded mid-flip, and the final chapter covers when to stop explaining yourself.",
@@ -898,7 +972,9 @@
         "Scripts for staying grounded when blame is flipped"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the DARVO & Fake Apology Self-Audit Scorecard, and a 30-Day Accountability & Clarity Action Plan.",
-      "who_its_for": "Women who keep ending up apologizing after raising a concern, and anyone who wants to recognize fake apologies and real accountability."
+      "who_its_for": "Women who keep ending up apologizing after raising a concern, and anyone who wants to recognize fake apologies and real accountability.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 30,
@@ -913,7 +989,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 249,
       "cover": "/img/covers/book-30.jpg",
       "short_blurb": "A practical, discreet planning guide for leaving a toxic or abusive relationship safely, from documents and finances to support and recovery.",
       "synopsis": "Leaving is a process, not one dramatic night. This book starts with assessing your risk level honestly, separating emotional toxicity from danger, and explains the rule of quiet preparation: why you do not announce your plans early.\n\nIt covers securing important documents for the Philippines and for OFWs, building a discreet emergency fund and separating finances, and protecting your phone and accounts. It shows how to build a safe circle with trusted contacts and code words, and how to plan for children, pets, housing and overseas contracts. Later chapters cover timing the exit safely, what to expect afterward such as hoovering, guilt and family pressure, and trauma-informed recovery and freedom.",
@@ -925,7 +1001,9 @@
         "What to expect after leaving and how to begin recovery"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table on exit habits, the Exit-Readiness & Safety Self-Audit Scorecard, and a 30-Day Discreet Exit & Safety Preparation Plan.",
-      "who_its_for": "Women preparing to leave a toxic or abusive relationship, including OFWs, and anyone who wants a careful, discreet plan. If you are in danger, contact local authorities or support services."
+      "who_its_for": "Women preparing to leave a toxic or abusive relationship, including OFWs, and anyone who wants a careful, discreet plan. If you are in danger, contact local authorities or support services.",
+      "christmas_price": 249,
+      "regular_price": 319
     },
     {
       "number": 31,
@@ -940,7 +1018,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-31.jpg",
       "short_blurb": "A thoughtful guide to the cultural script of enduring quietly, separating healthy resilience from self-erasure, and writing a new legacy of mutual love.",
       "synopsis": "Endurance can be a strength, until it stops being a choice. This book decodes the \"tiis ganda\" script, the idea of enduring quietly and looking fine, in modern love, and explains how families pass down the endurance rulebook.\n\nIt separates healthy resilience from toxic self-erasure, and looks at the aesthetics of suffering: looking \"fine\" while falling apart. It explains why low-effort and manipulative men benefit from the endurance script, and the hidden cost of swallowing your needs. Later chapters replace \"suffer now, be chosen later\" with active standards, show how to set boundaries without losing warmth, cover surviving pushback, guilt and family commentary, and close with writing a new legacy of joyful, mutual love.",
@@ -952,7 +1030,9 @@
         "How to handle family commentary while keeping your warmth"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Unlearning \"Tiis Ganda\" Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Filipina women raised to endure quietly, and women who want to honor their strength while choosing mutual, joyful love."
+      "who_its_for": "Filipina women raised to endure quietly, and women who want to honor their strength while choosing mutual, joyful love.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 32,
@@ -967,7 +1047,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 399,
       "cover": "/img/covers/book-32.jpg",
       "short_blurb": "A guide for overseas Filipina workers whose love has quietly turned into a monthly payroll, with clear boundaries for money, family requests and shared goals.",
       "synopsis": "Your overseas work is not an open ATM. This book explains how love can quietly turn into a monthly payroll, and how distance guilt and the \"prove you love me\" hook are used to ask for more.\n\nIt describes the remittance dependency cycle, shows how to spot red flags in \"shared dreams\" and fake projects, and looks at when his extended family treats you like the sponsor. It teaches how to say no without over-explaining your paycheck, and how to build an OFW financial boundary firewall. Later chapters cover married OFWs and the difference between shared goals and one-sided exploitation, how cutting off the money can reveal his true character, and coming home proud, secure and financially free.",
@@ -979,7 +1059,9 @@
         "How to build financial boundaries as an OFW"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the OFW & Remittance Trap Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "OFWs and overseas workers whose partner or his family depends on their remittances, and women who want to protect their earnings and their future."
+      "who_its_for": "OFWs and overseas workers whose partner or his family depends on their remittances, and women who want to protect their earnings and their future.",
+      "christmas_price": 399,
+      "regular_price": 499
     },
     {
       "number": 33,
@@ -994,7 +1076,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 249,
       "cover": "/img/covers/book-33.jpg",
       "short_blurb": "A respectful guide to telling genuine faith and forgiveness apart from guilt that keeps a woman in an unsafe relationship.",
       "synopsis": "Sacred words can be used to keep a woman unsafe. This book separates genuine faith from weaponized guilt, and explains that forgiveness does not require giving someone continued access to you.\n\nIt describes the guilt-compliance loop in religious conditioning, the \"cross to bear\" myth and romanticized suffering, and the difference between true repentance and performative remorse. It separates misused \"submission\" from mutual respect and partnership, and offers a safe faith and boundaries compass. Later chapters cover navigating well-meaning church friends and relatives, walking away when safety requires it without spiritual shame, and healing your faith while choosing safe, principled love.",
@@ -1006,7 +1088,9 @@
         "How to keep your faith while choosing safety"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Religion & Guilt Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women of faith who feel guilty for wanting safety or respect, and women pressured by religious language to stay in harmful relationships."
+      "who_its_for": "Women of faith who feel guilty for wanting safety or respect, and women pressured by religious language to stay in harmful relationships.",
+      "christmas_price": 249,
+      "regular_price": 319
     },
     {
       "number": 34,
@@ -1021,7 +1105,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-34.jpg",
       "short_blurb": "A calm guide to loving family without letting them run your home, covering entitlement, gossip, shared households and a partner who will not stand with you.",
       "synopsis": "Loving family without letting them run your home is possible. This book separates close family culture from unhealthy enmeshment, and describes the partner loyalty test: is he a shield or a bystander?\n\nIt exposes triangulation and family gossip networks, and covers living under one roof and shared-household friction. It addresses financial entitlement from his family, and how to shut down passive-aggressive digs with calm authority. The 3-zone in-law boundary map helps you decide what is shared and what is private, and later chapters cover holidays, parenting opinions and unannounced visits, what to do when your partner refuses to cut the cord, and building a warm, protected home of your own.",
@@ -1033,7 +1117,9 @@
         "How to handle holidays, visits and financial expectations calmly"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the In-Laws & Boundaries Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women dealing with intrusive or entitled in-laws, couples living with extended family, and anyone who wants a peaceful home with clear boundaries."
+      "who_its_for": "Women dealing with intrusive or entitled in-laws, couples living with extended family, and anyone who wants a peaceful home with clear boundaries.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 35,
@@ -1048,7 +1134,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-35.jpg",
       "short_blurb": "An encouraging guide for single or child-free Filipina women facing family timelines and holiday questions, and building a full life on their own terms.",
       "synopsis": "Your life is not a waiting room. This book describes the invisible timeline by which Philippine family culture can measure a woman's worth, and shows how to survive holiday interrogations without shrinking or exploding.\n\nIt questions the biological clock panic that leads to bad matches, and supports choosing to be child-free without lifelong guilt. It covers the single-woman tax, when family assumes your time and salary belong to everyone, and separates loneliness from regret. Later chapters cover friends pairing off, dating from wholeness instead of scarcity, building financial security, a home and chosen family, and writing your own definition of a full life.",
@@ -1060,7 +1146,9 @@
         "How to build security, home and community on your own terms"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Single & Thriving Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Single, unmarried or child-free Filipina women facing family pressure, and women who want to build a full life without rushing into the wrong relationship."
+      "who_its_for": "Single, unmarried or child-free Filipina women facing family pressure, and women who want to build a full life without rushing into the wrong relationship.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 36,
@@ -1075,7 +1163,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 399,
       "cover": "/img/covers/book-36.jpg",
       "short_blurb": "A practical guide to cross-cultural dating, covering power imbalances, online safety, money expectations, visa leverage and building an equal partnership.",
       "synopsis": "Love across cultures can be beautiful, and it can also hide power imbalances. This book compares the fantasy and reality of cross-cultural dating, and separates genuine curiosity from fetishization.\n\nIt covers currency, citizenship and invisible power imbalances, and communication styles across cultures, including directness, silence and saving face. It addresses online-to-in-person safety and vetting before you invest your heart or travel, and setting clear financial expectations around money, remittances and family support. Later chapters cover visa leverage and relocation risk, navigating racist remarks and stereotypes, long-distance discipline and timelines, and building an equal cross-cultural partnership rooted in mutual respect.",
@@ -1087,7 +1175,9 @@
         "How to build an equal partnership across cultures"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Dating Across Borders Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Filipina women dating or considering dating foreign partners, women in cross-border online relationships, and anyone weighing relocation for love."
+      "who_its_for": "Filipina women dating or considering dating foreign partners, women in cross-border online relationships, and anyone weighing relocation for love.",
+      "christmas_price": 399,
+      "regular_price": 499
     },
     {
       "number": 37,
@@ -1102,7 +1192,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-37.jpg",
       "short_blurb": "A guide for successful Filipina women whose partner struggles with her success, covering fragile egos, financial control and choosing a partner who celebrates her.",
       "synopsis": "Your success was never supposed to be an apology. This book explains the unspoken script that links a man's ego to out-earning his partner, and describes seven subtle ways fragile egos punish an accomplished woman.\n\nIt explains why capable Filipinas shrink their wins to keep the peace, and when \"provider pride\" turns into financial control or silent resentment. It covers out-earning your partner without becoming his mother or his sponsor, protecting your career, business and assets, and spotting sabotage disguised as \"concern.\" Later chapters cover family commentary that mocks a husband who earns less, the pride conversation that tests whether he can grow with your success, and choosing partners who stand tall beside you.",
@@ -1114,7 +1204,9 @@
         "How to test whether he can grow with your success"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Money, Pride & Machismo Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Successful Filipina professionals, business owners and OFWs whose success creates tension with a partner, and women who want a partner proud of their growth."
+      "who_its_for": "Successful Filipina professionals, business owners and OFWs whose success creates tension with a partner, and women who want a partner proud of their growth.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 38,
@@ -1129,7 +1221,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 249,
       "cover": "/img/covers/book-38.jpg",
       "short_blurb": "A reflective guide to seeing how family patterns of infidelity and emotional absence shape what feels \"normal,\" and to becoming the first generation of peace.",
       "synopsis": "Family patterns can become a default template without anyone noticing. This book describes the unspoken inheritance of relationship patterns, and why growing up around infidelity can make betrayal start to feel \"normal.\"\n\nIt looks at the emotionally absent father and the partner you keep choosing, and dismantles the cultural excuse that \"men are just like that.\" It covers the silent endurance trap, when watching a mother suffer becomes a loyalty test, and shows how to map your family relationship tree without turning against your parents. Later chapters explain why familiar chaos feels like chemistry, how to rewire for emotional presence and faithfulness, how to protect your standards around relatives who tell you to tolerate more, and how to become the first generation of peace in your family tree.",
@@ -1141,7 +1233,9 @@
         "How to protect your standards and build a new pattern"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, and the Generational Patterns Self-Audit Scorecard.",
-      "who_its_for": "Women who notice repeated patterns of infidelity or absence in their family, and women who want to choose differently for themselves."
+      "who_its_for": "Women who notice repeated patterns of infidelity or absence in their family, and women who want to choose differently for themselves.",
+      "christmas_price": 249,
+      "regular_price": 319
     },
     {
       "number": 39,
@@ -1156,7 +1250,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-39.jpg",
       "short_blurb": "A clear guide to separating family pressure to marry from real readiness, spotting stall tactics, and saying yes only when your standards agree.",
       "synopsis": "Everyone keeps asking when you are walking down the aisle, but the better question is whether he is ready to build a life with you. This book addresses the \"when are you getting married?\" chorus and separates family pressure from readiness.\n\nIt explains the ring myth, why marriage magnifies who he already is instead of changing him, and covers sunk-cost panic about years already invested. It looks at \"shut-up rings\" and endless engagements as stall tactics, and describes what real leadership and readiness look like. Later chapters cover financial, emotional and household readiness conversations before saying yes, age and biological clock pressure, overseas engagements and long-distance proposals, calling off or pausing a wedding without shame, and saying yes only when your standards agree.",
@@ -1168,7 +1262,9 @@
         "How to pause or call off an engagement without shame"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, and the Wedding Readiness Self-Audit Scorecard.",
-      "who_its_for": "Engaged or long-term partnered women facing pressure to marry, women unsure whether their partner is ready, and anyone deciding whether to say yes."
+      "who_its_for": "Engaged or long-term partnered women facing pressure to marry, women unsure whether their partner is ready, and anyone deciding whether to say yes.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 40,
@@ -1183,7 +1279,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-40.jpg",
       "short_blurb": "A practical guide to parallel parenting after a high-conflict breakup, with calm communication methods and ways to protect your children and yourself.",
       "synopsis": "Traditional co-parenting advice often fails with a high-conflict ex. This book explains why, and introduces the switch from co-parenting to parallel parenting as a new blueprint for sanity.\n\nIt covers grey-rock and BIFF communication (brief, informative, friendly, firm), and handling financial manipulation, delayed support and guilt trips. It shows how to protect children from triangulation, badmouthing and loyalty binds, and how to navigate handoffs, holidays, school events and relatives who take his side. Later chapters cover long-distance and OFW high-conflict co-parenting, documenting calmly, being the steady anchor your children need, and rebuilding your identity, peace and joy.",
@@ -1195,7 +1291,9 @@
         "How to document calmly and rebuild your own peace"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, and the High-Conflict Co-Parenting Self-Audit Scorecard.",
-      "who_its_for": "Mothers co-parenting with a high-conflict ex, including OFW mothers parenting across distance, and anyone seeking calmer communication for their children's sake. Custody and legal questions should be confirmed with a qualified lawyer."
+      "who_its_for": "Mothers co-parenting with a high-conflict ex, including OFW mothers parenting across distance, and anyone seeking calmer communication for their children's sake. Custody and legal questions should be confirmed with a qualified lawyer.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 41,
@@ -1210,7 +1308,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 399,
       "cover": "/img/covers/book-41.jpg",
       "short_blurb": "A structured 90-day plan for observing a new man's consistency, conflict style, values and money habits before you fully invest.",
       "synopsis": "Ninety days of observation beats three years of hope. This book explains the difference between the representative and the real man, and why early charm can mislead.\n\nIt divides vetting into three stages: days 1 to 30 for consistency, reliability and pacing; days 31 to 60 for conflict, boundaries and disappointment; and days 61 to 90 for values, money habits and life integration. It offers open-ended questions that strip away rehearsed answers, and real-life micro-tests for watching how he handles friction. It covers vetting long-distance, online and OFW connections, reading his circle of friends, family and past patterns, the day-90 audit that scores evidence over potential, and exiting cleanly when he fails the vetting window.",
@@ -1222,7 +1320,9 @@
         "How to run a day-90 audit and exit cleanly if needed"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the 90-Day Vetting Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women starting to date someone new, women dating online or long-distance, and anyone who wants a clear process for judging character."
+      "who_its_for": "Women starting to date someone new, women dating online or long-distance, and anyone who wants a clear process for judging character.",
+      "christmas_price": 399,
+      "regular_price": 499
     },
     {
       "number": 42,
@@ -1237,7 +1337,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-42.jpg",
       "short_blurb": "A guide to reading character through how a man treats waiters, guards, helpers and strangers, and choosing kindness that does not depend on status.",
       "synopsis": "How he treats strangers can predict how he will treat you. This book introduces the power-gap mirror for reading selective politeness.\n\nIt covers the restaurant and service test with waiters, cashiers and delivery riders, and respect toward security guards, drivers and household helpers. It looks at traffic, lines and minor delays as a window into his stress threshold, and at how he speaks about exes, coworkers and vulnerable people. It separates public generosity from private decency, looks at how he treats your family and elders, and explains why \"he's only rude to them, never to me\" does not last. Later chapters cover addressing disrespect in the moment without causing a scene, and choosing a man whose kindness does not depend on status.",
@@ -1249,7 +1349,9 @@
         "How to address disrespect calmly in the moment"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Character Stress-Test Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women dating or in a relationship who want to read character beyond romance, and anyone who values everyday kindness."
+      "who_its_for": "Women dating or in a relationship who want to read character beyond romance, and anyone who values everyday kindness.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 43,
@@ -1264,7 +1366,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-43.jpg",
       "short_blurb": "A guide to judging a man by what he does when he is proven wrong, from dodge moves and DARVO to real apologies and a 30-day repair window.",
       "synopsis": "Being proven wrong is one of the truest tests of a grown man. This book contrasts ego with integrity and looks at what happens inside him when he is caught out.\n\nIt describes five classic dodge moves: deflect, minimize, blame, sulk and reverse, and shows how DARVO turns his mistake into your fault. It compares a real apology with a shut-you-up apology, and explains why guilt spirals are not ownership. It introduces the 30-day repair window for measuring changed behavior over words, and covers accountability around money, flakiness and broken promises. Later chapters address cultural traps where Filipina women end up apologizing for bringing it up, how to raise a mistake clearly, and walking away from a man who protects his ego over your peace.",
@@ -1276,7 +1378,9 @@
         "How to raise a mistake clearly without being pulled into a trap"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, and the Accountability Litmus Test Self-Audit Scorecard.",
-      "who_its_for": "Women whose partner avoids responsibility when wrong, and women who want to judge accountability by actions."
+      "who_its_for": "Women whose partner avoids responsibility when wrong, and women who want to judge accountability by actions.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 44,
@@ -1291,7 +1395,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-44.jpg",
       "short_blurb": "A plain-English overview of protecting pre-marital assets, credit, property and records before marriage, and raising the topic calmly.",
       "synopsis": "Protecting what you built is wisdom, never distrust. This book explains why love alone does not protect your name, and covers documenting pre-marital assets before marriage.\n\nIt explains prenuptial agreements in plain English without shame or taboo, and shows how to bring up a prenup calmly and read his real reaction. It covers hidden risks to your name and credit from co-signing and loans, and keeping titles and ownership clean for condos, land and businesses. It addresses OFW and cross-border asset protection, introduces a receipts system for a clean financial paper trail, and lists five pre-marriage financial transparency conversations, closing with building shared wealth safely without losing independence.",
@@ -1303,7 +1407,9 @@
         "How to build a clean financial paper trail"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Asset & Financial Protection Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women preparing for marriage who want to protect their assets, credit and property, including OFWs with assets across borders. Confirm legal details with a qualified lawyer."
+      "who_its_for": "Women preparing for marriage who want to protect their assets, credit and property, including OFWs with assets across borders. Confirm legal details with a qualified lawyer.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 45,
@@ -1318,7 +1424,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-45.jpg",
       "short_blurb": "A calm guide to hidden phones, \"work friends,\" shady social media habits and half-truths, with scripts for addressing digital secrecy without begging.",
       "synopsis": "Your gut may already know something is off. This book draws the line between privacy and secrecy before you start doubting your sanity.\n\nIt describes the hidden phone playbook of face-down screens, silent notifications and sudden guarding, and shows how \"she is just a work friend\" can hide emotional triangulation. It covers shady social media habits such as orbiting exes, hidden stories and selective visibility, and breadcrumbs of partial truth and trickle-truthing. It explains the gaslighting flip when a calm question makes you \"crazy,\" and covers long-distance and OFW digital trust. Later chapters explain why playing detective ruins your peace, offer word-for-word scripts for addressing secrecy, and focus on choosing men who have nothing to hide.",
@@ -1330,7 +1436,9 @@
         "Scripts for addressing secrecy calmly"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Secrecy & Digital Trust Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women who sense secrecy around a partner's phone or social media, including in long-distance relationships, and women who want clarity without becoming a detective."
+      "who_its_for": "Women who sense secrecy around a partner's phone or social media, including in long-distance relationships, and women who want clarity without becoming a detective.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 46,
@@ -1345,7 +1453,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-46.jpg",
       "short_blurb": "A steady guide for the aftermath of betrayal, helping you stabilize, tell remorse from regret, and decide between verified repair and walking away.",
       "synopsis": "Standing in the aftermath of betrayal without losing yourself takes time. This book starts with the shock wave and stabilizing your mind, body and practical safety first, and explains why you do not have to decide today.\n\nIt separates remorse from regret, showing how to tell genuine accountability apart from getting caught, and sets out five non-negotiable pillars of verified repair. It covers outside noise such as family pressure and \"for the kids\" guilt, and financial, legal and OFW protection while you decide. The repair audit measures consistent proof over 90 days, and later chapters cover when walking away is the healthiest choice, scripts for demanding real repair or ending things with dignity, and rebuilding trust in yourself either way.",
@@ -1357,7 +1465,9 @@
         "How to measure repair over 90 days or walk away with dignity"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Betrayal Repair Readiness Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women deciding whether to stay or leave after betrayal, and women who want clear standards for real repair."
+      "who_its_for": "Women deciding whether to stay or leave after betrayal, and women who want clear standards for real repair.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 47,
@@ -1372,7 +1482,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-47.jpg",
       "short_blurb": "A clarity guide for replacing \"maybe\" with a clear standard, writing your non-negotiables, and recognizing real reciprocity when it arrives.",
       "synopsis": "\"Maybe\" can be the most expensive word in your love life. This book explains the scarcity illusion, how the fear of being alone quietly lowers standards, and decodes the \"lukewarm yes,\" showing why mixed signals are a clear no.\n\nIt covers the Philippine timeline trap of \"when are you getting married?\" pressure, and explains that solitude is not loneliness. It separates chemistry from compatibility, and guides you to write your non-negotiables around five core pillars instead of surface wish lists. Later chapters cover an early vetting filter, dating as an accomplished woman or OFW, scripts for turning down lukewarm men without guilt, and recognizing real reciprocity.",
@@ -1384,7 +1494,9 @@
         "How to recognize real reciprocity"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, and the \"Hell Yes\" Standards & Clarity Self-Audit Scorecard.",
-      "who_its_for": "Women tired of lukewarm dating, women facing pressure to settle, and anyone who wants clear standards before investing."
+      "who_its_for": "Women tired of lukewarm dating, women facing pressure to settle, and anyone who wants clear standards before investing.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 48,
@@ -1399,7 +1511,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-48.jpg",
       "short_blurb": "A practical guide to dating apps that helps you build a standards-first profile, filter time-wasters and scammers, and move safely toward a first date.",
       "synopsis": "Dating apps can feel like a second job. This book explains how swipe platforms are built to keep you engaged, and shows how to design a standards-first profile that attracts serious men and repels time-wasters.\n\nIt covers the first-message filter, spotting time-wasters and \"just seeing where it goes\" men, and recognizing love-scammers, fake profiles and financial traps, especially for OFWs and cross-border daters. It looks at players and married men hiding behind profiles, and how to move from chat to video call to a safe first date. Later chapters cover handling ghosting and slow fades, scripts for setting boundaries and unmatching cleanly, and preventing app burnout.",
@@ -1411,7 +1523,9 @@
         "How to handle ghosting and protect your energy"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Digital Vetting Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women using dating apps, including OFWs and cross-border daters, and anyone tired of time-wasters and scams online."
+      "who_its_for": "Women using dating apps, including OFWs and cross-border daters, and anyone tired of time-wasters and scams online.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 49,
@@ -1426,7 +1540,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 249,
       "cover": "/img/covers/book-49.jpg",
       "short_blurb": "A guide to auditing your friendships, telling truth-tellers from enablers, and building a grounded sisterhood that supports high standards.",
       "synopsis": "Your love life rarely rises higher than your closest circle. This book explains how friends shape dating standards, and separates truth-tellers from enablers.\n\nIt covers group chats where venting turns into staying stuck together, subtle saboteurs and backhanded advice, and outgrowing old circles without cruelty. It looks at sisterhood across borders for OFWs, and introduces the three-ring friendship audit for inner, middle and outer circles. Later chapters show how to become a truth-telling friend yourself, offer scripts for boundaries with enablers, and focus on building a grounded, high-standards sisterhood at any age.",
@@ -1438,7 +1552,9 @@
         "How to build a supportive sisterhood"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Sisterhood Standards Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women who want honest friends who support their standards, OFWs navigating friendship far from home, and anyone rethinking their circle."
+      "who_its_for": "Women who want honest friends who support their standards, OFWs navigating friendship far from home, and anyone rethinking their circle.",
+      "christmas_price": 249,
+      "regular_price": 319
     },
     {
       "number": 50,
@@ -1453,7 +1569,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 249,
       "cover": "/img/covers/book-50.jpg",
       "short_blurb": "A lifelong framework for managing your time, heart, energy and future like a portfolio, and choosing partners who add to your life instead of draining it.",
       "synopsis": "This book describes the quiet architecture of a woman who protects her peace. It explains what \"your peace as a portfolio\" means: managing your time, heart, energy and future with care.\n\nIt sets out four pillars of a peace portfolio: emotional steadiness, financial sovereignty, community and safety. It shows how to tell multipliers from subtractors, brings together red flags, healing, boundaries and protection, and introduces the non-negotiable partner scorecard for vetting character, consistency, financial integrity and repair. Later chapters cover keeping standards alive in committed relationships and marriage, financial and life sovereignty, navigating seasons of change, scripts for high-standards conversations, and a lifelong peace manifesto.",
@@ -1465,7 +1581,9 @@
         "How to keep standards alive through life changes"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table on subtractors vs. multipliers, the Lifelong Peace Portfolio Self-Audit Scorecard, and a 30-Day Standards Reset & Annual Peace Review Plan.",
-      "who_its_for": "Women who want a long-term framework for protecting their peace, whether single, dating or married."
+      "who_its_for": "Women who want a long-term framework for protecting their peace, whether single, dating or married.",
+      "christmas_price": 249,
+      "regular_price": 319
     },
     {
       "number": 51,
@@ -1480,7 +1598,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-51.jpg",
       "short_blurb": "A guide to recognizing emotional affairs while they are still called \"just a friend,\" and to having a calm boundary conversation.",
       "synopsis": "When nothing \"happened\" yet, everything can already have changed. This book explains what an emotional affair is and what it is not, and why \"she's just a friend\" works so well as a shield.\n\nIt maps the five stages of the emotional affair drift, and describes the venting trap, when she knows your arguments first. It covers five archetypes of the \"just a friend\" woman, digital body language and quiet clues, and a boundary matrix separating privacy from secrecy. It addresses long-distance, OFW life and the loneliness excuse, shows how to have the calm boundary conversation without spiraling, and compares real repair with fake compliance.",
@@ -1492,7 +1610,9 @@
         "How to address it calmly and judge real repair"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the 15-item Emotional Affair Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women uneasy about a partner's close \"friendship,\" including women in long-distance relationships, and anyone who wants clarity before things go further."
+      "who_its_for": "Women uneasy about a partner's close \"friendship,\" including women in long-distance relationships, and anyone who wants clarity before things go further.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 52,
@@ -1507,7 +1627,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 399,
       "cover": "/img/covers/book-52.jpg",
       "short_blurb": "A guide to the small online behaviors that quietly disrespect a relationship, and to setting clean digital boundaries without sounding controlling.",
       "synopsis": "Small \"harmless\" clicks can add up. This book explains what micro-cheating is and why it hurts so deeply, and describes the micro-cheating escalation funnel.\n\nIt covers thirst-trap likes, strategic follows and public disrespect, late-night DMs and story replies, and the \"single online\" act of hiding you on social media. It introduces four quiet leaks for spotting disrespect without spying, and covers dating apps, \"just browsing\" and keeping options open. Later chapters look at why men micro-cheat, how to set clean digital boundaries, and when small disrespect becomes a dealbreaker.",
@@ -1519,7 +1639,9 @@
         "When small disrespect becomes a dealbreaker"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the 15-item Micro-Cheating Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women bothered by a partner's online behavior, and couples who want clear digital boundaries."
+      "who_its_for": "Women bothered by a partner's online behavior, and couples who want clear digital boundaries.",
+      "christmas_price": 399,
+      "regular_price": 499
     },
     {
       "number": 53,
@@ -1534,7 +1656,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-53.jpg",
       "short_blurb": "A guide to workplace closeness, after-hours events and work trips, with a transparency map and calm ways to address flirting.",
       "synopsis": "When \"it's just work\" stops looking like work, it helps to know where the line is. This book explains why the \"office wife\" joke is never truly harmless, and looks at BPO night shifts, overtime and close office friendships.\n\nIt describes the workplace intimacy boundary spectrum, and covers after-work drinks, team buildings and blurred lines. It separates real work travel from convenient cover, and looks at work apps used as secret flirting channels. It introduces the work-trip and after-hours transparency map, covers OFW and overseas workplaces, shows how to address workplace flirting without looking possessive, and compares a clean professional reset with an ongoing cover-up.",
@@ -1546,7 +1668,9 @@
         "How to address workplace flirting calmly"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the 15-item Workplace & Work-Trip Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women concerned about a partner's workplace closeness, including partners of shift workers and OFWs, and couples setting boundaries around work."
+      "who_its_for": "Women concerned about a partner's workplace closeness, including partners of shift workers and OFWs, and couples setting boundaries around work.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 54,
@@ -1561,7 +1685,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 399,
       "cover": "/img/covers/book-54.jpg",
       "short_blurb": "A guide to recognizing burner profiles, disappearing chats, hidden apps and double-life schedules, and to setting digital transparency standards without policing.",
       "synopsis": "When the man next to you has a second life in his pocket, the signs often leak into daily life. This book separates privacy from digital hideouts, and explains why some men build faceless burner profiles and alter-ego accounts.\n\nIt covers vanish mode, disappearing chats and auto-delete habits, and hidden apps, vault calculators and second SIMs. It describes the double-life schedule and how deception leaks into time, money and sleep, and covers OFW and long-distance double lives. It addresses digital gaslighting such as \"that account was hacked,\" explains why becoming a full-time cyber-detective destroys your peace, and shows how to set transparency standards and step out of suspicion into reality.",
@@ -1573,7 +1697,9 @@
         "How to set transparency standards without policing his phone"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, and the 15-item Digital Deception Self-Audit Scorecard.",
-      "who_its_for": "Women who suspect secret accounts or a double life, including in long-distance relationships, and women who want clarity without constant suspicion."
+      "who_its_for": "Women who suspect secret accounts or a double life, including in long-distance relationships, and women who want clarity without constant suspicion.",
+      "christmas_price": 399,
+      "regular_price": 499
     },
     {
       "number": 55,
@@ -1588,7 +1714,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 249,
       "cover": "/img/covers/book-55.jpg",
       "short_blurb": "A dignity-first guide to moving blame away from the other woman and back to the partner who broke trust, without public shaming or drama.",
       "synopsis": "After betrayal, anger often lands on the wrong person. This book asks who made the vow, and separates moral disappointment from actual accountability.\n\nIt explains the blame trap in Philippine culture, and how gossip and pressure can keep him safe. It describes how dishonest men pit two women against each other, and considers when she did not know and when she did, while keeping his responsibility first. It warns about the public-shaming trap of viral call-outs, covers OFW marriages and provincial gossip, and explains why \"fighting for your man\" against another woman is a rigged game. Later chapters cover what true accountability from him looks like, boundaries with enablers, and stepping out of the triangle with dignity.",
@@ -1600,7 +1726,9 @@
         "How to step out of the triangle with dignity"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, and the 15-item Accountability & Blame-Trap Self-Audit Scorecard.",
-      "who_its_for": "Women hurt by a partner's affair who feel pulled into conflict with the other woman, and women who want to focus on accountability and dignity."
+      "who_its_for": "Women hurt by a partner's affair who feel pulled into conflict with the other woman, and women who want to focus on accountability and dignity.",
+      "christmas_price": 249,
+      "regular_price": 319
     },
     {
       "number": 56,
@@ -1615,7 +1743,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-56.jpg",
       "short_blurb": "A calm guide to gathering clarity when you suspect lies, using observation, a fact log and composed questions instead of panic or snooping.",
       "synopsis": "Losing your cool usually helps the liar. This book explains the anatomy of a spiral and why panic makes you miss the plainest facts.\n\nIt shows how to observe baselines instead of playing detective, and introduces the quiet fact log that separates observable reality from overthinking. It covers asking open, calm questions, and recognizing micro-tells such as story drift, alibis and sudden anger. It offers the 72-hour composure rule for when you stumble across proof, covers long-distance and OFW relationships, and draws the dignity line against snooping, tracking apps and ambush confrontations. It closes with the one-conversation clarity standard and moving from doubt to decisive peace.",
@@ -1627,7 +1755,9 @@
         "Why snooping and tracking backfire"
       ],
       "inside": "10 chapters and a Red Flag vs. Green Flag comparison table.",
-      "who_its_for": "Women who suspect dishonesty and want clarity calmly, including in long-distance relationships, and women who want to protect their dignity while finding the truth."
+      "who_its_for": "Women who suspect dishonesty and want clarity calmly, including in long-distance relationships, and women who want to protect their dignity while finding the truth.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 57,
@@ -1642,7 +1772,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-57.jpg",
       "short_blurb": "A guide to understanding hoovering, the sudden change and begging that often follows being caught, and to holding firm boundaries without cruelty.",
       "synopsis": "The man who ignored your tears can suddenly become unable to stop crying once he is caught. This book explains what hoovering is: the post-betrayal pull that draws you back in.\n\nIt separates crisis compliance from character change, and explains why panic reform often expires quickly. It describes five classic hoovering plays, including tears, grand gestures, nostalgia and crisis hooks, and explains why your heart wants to believe him. It offers an \"I changed!\" checklist, covers family, church and friends recruited to beg, and looks at long-distance and OFW hoovering. Later chapters cover the second-chance expiration cycle, holding firm boundaries, and choosing real character over spotlight apologies.",
@@ -1654,7 +1784,9 @@
         "How to hold firm boundaries against begging"
       ],
       "inside": "10 chapters and a Red Flag vs. Green Flag comparison table.",
-      "who_its_for": "Women being pulled back by a partner's sudden change after betrayal, and women deciding whether a second chance is real."
+      "who_its_for": "Women being pulled back by a partner's sudden change after betrayal, and women deciding whether a second chance is real.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 58,
@@ -1669,7 +1801,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-58.jpg",
       "short_blurb": "A clear guide to telling a repeated pattern of cheating apart from a genuine one-time rupture, using accountability, honesty and a 90-day audit.",
       "synopsis": "Hope is not a strategy when trust has been broken. This book questions the myth of the accidental affair and separates choices from mistakes.\n\nIt describes the architecture of a serial cheater, including entitlement, compartmentalization and thrill, and what a genuine one-time rupture looks like afterward. It covers the discovery test of confession vs. being cornered with proof, and trickle-truthing and minimization. It addresses cultural scripts that pressure Filipina women to forgive repeat betrayal, and long-distance, OFW and travel infidelity. The 90-day accountability audit measures real repair, with scripts for setting terms or ending the cycle.",
@@ -1681,7 +1813,9 @@
         "How to run a 90-day accountability audit"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Serial Pattern vs. Genuine Repair Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women deciding whether a partner's betrayal was a repeated pattern, and women who want clear standards for repair."
+      "who_its_for": "Women deciding whether a partner's betrayal was a repeated pattern, and women who want clear standards for repair.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 59,
@@ -1696,7 +1830,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-59.jpg",
       "short_blurb": "A guide to telling intuition apart from insecurity, and to responding calmly when a partner calls your reasonable questions \"insecurity.\"",
       "synopsis": "A calm question can suddenly become \"your problem.\" This book separates intuition from insecurity, and pattern recognition from paranoia.\n\nIt describes the defensiveness playbook of DARVO, tone policing and blame-shifting, and explains why honest men reassure while shady men attack your \"trust issues.\" It covers phone secrecy and the hidden-screen excuse, the \"crazy ex\" tactic, and social media fog. It explains how being called controlling slowly silences grounded women, shows how to stay grounded in facts, offers word-for-word scripts to dismantle defensiveness, and helps you trust what you see over what he spins.",
@@ -1708,7 +1842,9 @@
         "Scripts for responding to defensiveness calmly"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Defensiveness & Gaslighting Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women told they are \"insecure\" or \"controlling\" for asking reasonable questions, and women who want to trust their own judgment."
+      "who_its_for": "Women told they are \"insecure\" or \"controlling\" for asking reasonable questions, and women who want to trust their own judgment.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 60,
@@ -1723,7 +1859,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-60.jpg",
       "short_blurb": "A dignity-first guide to leaving after infidelity, with a quiet exit plan, a short goodbye, and ways to handle the aftermath without revenge.",
       "synopsis": "A clean exit is a strong answer to betrayal. This book starts with the dignity decision: stopping the urge to compete, beg or prove your worth, and explains why revenge backfires.\n\nIt lays out the quiet exit plan for finances, documents, living space and support, and covers the final conversation and a short, unarguable goodbye. It addresses the aftershock of his panic, smear campaigns and sudden apologies, and managing family, in-laws, children and community gossip. Later chapters cover digital hygiene, processing rage and grief privately, dignified exit scripts, and rebuilding peace and self-respect.",
@@ -1735,7 +1871,9 @@
         "How to process grief and rebuild self-respect"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Dignified Exit Readiness Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women leaving a relationship after infidelity, and women who want to leave calmly without drama."
+      "who_its_for": "Women leaving a relationship after infidelity, and women who want to leave calmly without drama.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 61,
@@ -1750,7 +1888,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 399,
       "cover": "/img/covers/book-61.jpg",
       "short_blurb": "A day-by-day 60-day no-contact plan for breaking the withdrawal loop after a toxic relationship, including modified no-contact when contact is unavoidable.",
       "synopsis": "Silence can be the way out of the loop. This book explains why breaking up can feel like physical withdrawal, and what real no-contact means compared with the fake versions that keep you stuck.\n\nIt covers the clean exit message, then walks through days 1 to 14 and the panic window, days 15 to 30 when nostalgia edits your memory, and handling breadcrumbs, hoovering and \"can we talk?\" texts. It explains modified no-contact for co-parenting, shared workplaces and shared debt. Later stages cover days 31 to 45 and filling the quiet, days 46 to 60 and seeing him clearly, and day 61 and beyond.",
@@ -1762,7 +1900,9 @@
         "How to use modified no-contact when contact is required"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the 15-item No-Contact Withdrawal & Readiness Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women recovering from a toxic relationship who keep getting pulled back into contact, and women who need a structured plan to detach."
+      "who_its_for": "Women recovering from a toxic relationship who keep getting pulled back into contact, and women who need a structured plan to detach.",
+      "christmas_price": 399,
+      "regular_price": 499
     },
     {
       "number": 62,
@@ -1777,7 +1917,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-62.jpg",
       "short_blurb": "A practical guide to breaking the habit of checking an ex's social media, with digital boundaries, late-night strategies and emotional first aid.",
       "synopsis": "Every profile check can reopen the wound you are trying to close. This book explains why your thumb reaches for his name before your brain catches up, and the illusion of control, why knowing never calms you down.\n\nIt decodes the highlight reel of curated posts and soft-launches, and covers burner accounts and indirect checking. It helps you choose between block, mute, restrict or delete, and covers retraining your algorithm and cleaning your digital environment. Later chapters cover not performing for his story views, winning the late-night scroll battle, emotional first aid when you see something that hurts, and rebuilding real-world presence.",
@@ -1789,7 +1929,9 @@
         "How to recover when you see something that hurts"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the 15-item Digital Detachment Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women who keep checking an ex's social media after a breakup, and anyone trying to detach digitally."
+      "who_its_for": "Women who keep checking an ex's social media after a breakup, and anyone trying to detach digitally.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 63,
@@ -1804,7 +1946,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-63.jpg",
       "short_blurb": "A compassionate guide to grieving the potential you fell in love with, releasing the imaginary future, and choosing reality over potential.",
       "synopsis": "Letting go of a fantasy can hurt more than leaving reality. This book explains the potential trap and how smart women fall in love with a blueprint, and compares the audition phase with the real man.\n\nIt looks at why Filipina women are trained to be \"build-a-man\" partners, and the sunk-cost trap of years invested. It separates his words from his patterns, and explains why you cannot love someone into readiness. It describes five stages of grieving a phantom future, releasing the imaginary timeline of weddings, homes and plans, returning the goodness back to yourself, and falling in love with reality.",
@@ -1816,7 +1958,9 @@
         "How to choose reality over potential"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the 15-item Potential-Trap & Reality-Check Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women grieving the future they imagined with someone, and women ready to stop dating potential."
+      "who_its_for": "Women grieving the future they imagined with someone, and women ready to stop dating potential.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 64,
@@ -1831,7 +1975,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-64.jpg",
       "short_blurb": "A supportive guide to stopping the self-blame spiral after rejection, ghosting or discard, and rebuilding self-worth through daily proof.",
       "synopsis": "When rejection turns into self-interrogation, it helps to understand why. This book explains why the brain treats sudden discard like a personal defect, and the good-girl conditioning behind over-blaming yourself.\n\nIt separates his lack of capacity from your worth, and describes the autopsy trap of replaying every text. It covers ghosting, slow fades and cold discards, and dismantling the comparison loop. Later chapters separate honest accountability from toxic self-punishment, cover handling family comments, rebuilding self-worth through daily proof, and letting rejection filter your future.",
@@ -1843,7 +1987,9 @@
         "How to rebuild self-worth through daily actions"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the 15-item Self-Blame & Self-Worth Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women stuck replaying a rejection or discard, and women rebuilding self-worth after a breakup."
+      "who_its_for": "Women stuck replaying a rejection or discard, and women rebuilding self-worth after a breakup.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 65,
@@ -1858,7 +2004,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-65.jpg",
       "short_blurb": "A steadying guide for when an ex moves on quickly, explaining performative glow-ups and rebounds, and helping you reclaim your own growth.",
       "synopsis": "When he moves on faster than you can catch your breath, it can feel personal. This book explains the psychology of speed, and why unhealed men replace instead of reflect.\n\nIt decodes the performative \"glow-up\" and public soft launches, and why he suddenly does for her what he refused to do for you. It describes the honeymoon mirage, and shows how to stop the new-girlfriend audit. It covers mutual friends reporting his new life, why slower healing is deeper strength, what to do if he circles back, and reclaiming your real glow-up.",
@@ -1870,7 +2016,9 @@
         "How to reclaim your own growth"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, and the 15-item Rebound Trigger & Detachment Self-Audit Scorecard.",
-      "who_its_for": "Women hurt by an ex's quick new relationship or public glow-up, and women working to detach and heal."
+      "who_its_for": "Women hurt by an ex's quick new relationship or public glow-up, and women working to detach and heal.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 66,
@@ -1885,7 +2033,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 249,
       "cover": "/img/covers/book-66.jpg",
       "short_blurb": "A composed guide to handling gossip, smear campaigns and nosy questions after a public breakup, while protecting your privacy and peace.",
       "synopsis": "When your private heartbreak becomes everybody's topic, privacy becomes a form of self-respect. This book explains the rumor mill without letting it define you, and the dignity rule: why fighting fire with screenshots backfires.\n\nIt helps you sort your circle into true allies, neutral bystanders and information leaks, and covers an ex who runs a smear campaign. It addresses shared friend groups, weddings and group chats, and workplace, church, small-town or OFW community talk. Later chapters cover shutting down nosy questions with poise, social media hygiene, letting go of mutual friends who choose convenience, and calm privacy as a permanent standard.",
@@ -1897,7 +2045,9 @@
         "How to protect your privacy online and offline"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the 15-item Privacy & Social Peace Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women facing gossip or a public breakup, including in close communities and OFW circles, and women who want to protect their privacy."
+      "who_its_for": "Women facing gossip or a public breakup, including in close communities and OFW circles, and women who want to protect their privacy.",
+      "christmas_price": 249,
+      "regular_price": 319
     },
     {
       "number": 67,
@@ -1912,7 +2062,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 249,
       "cover": "/img/covers/book-67.jpg",
       "short_blurb": "A practical checklist-style guide to separating shared leases, debts, accounts and belongings after a breakup, calmly and with documentation.",
       "synopsis": "When the heart has left but the bills are still tied together, practical steps matter. This book starts with the master inventory, listing every tie before you make a move.\n\nIt covers untangling shared leases, condos, utilities and security deposits, and separating shared debts, credit cards, installments and co-signed loans. It addresses informal loans, e-wallets and OFW remittance ties, and cutting digital ties such as subscriptions, passwords, cloud storage and devices. Later chapters cover dividing belongings, business-only communication, handling stalling or dodged payments, knowing when to cut a financial loss to buy back peace, and financial sovereignty as a permanent standard.",
@@ -1924,7 +2074,9 @@
         "How to communicate calmly and in writing"
       ],
       "inside": "10 chapters and a Red Flag vs. Green Flag comparison table.",
-      "who_its_for": "Women separating finances, housing or accounts after a breakup, including OFWs with shared remittance ties. Confirm legal or debt questions with a qualified professional."
+      "who_its_for": "Women separating finances, housing or accounts after a breakup, including OFWs with shared remittance ties. Confirm legal or debt questions with a qualified professional.",
+      "christmas_price": 249,
+      "regular_price": 319
     },
     {
       "number": 68,
@@ -1939,7 +2091,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-68.jpg",
       "short_blurb": "A gentle guide to understanding why calm can feel strange after years of drama, and to retraining your tolerance for consistency and respect.",
       "synopsis": "When calm feels like an emergency, something has been rewired. This book explains how emotional rollercoasters reshape your idea of love, and why \"boring\" often means safe.\n\nIt describes intermittent reinforcement, the slot-machine cycle of hot-and-cold men, and how to read false alarms by telling anxiety apart from genuine attraction. It looks at inherited hyper-vigilance, and self-sabotage in quiet seasons. Later chapters offer practical nervous system regulation for everyday life, retraining your tolerance for consistency, scripts for pausing reactive urges, and making peace your new normal.",
@@ -1951,7 +2103,9 @@
         "How to build a tolerance for steady, respectful love"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Nervous System & Chaos-Addiction Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women who feel restless or bored in calm relationships after years of drama, and women learning to feel safe with consistency."
+      "who_its_for": "Women who feel restless or bored in calm relationships after years of drama, and women learning to feel safe with consistency.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 69,
@@ -1966,7 +2120,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-69.jpg",
       "short_blurb": "A restorative guide to rebuilding trust in your own judgment after ignoring red flags, with daily practices and scripts for honoring your gut.",
       "synopsis": "There is a quiet grief in having overruled yourself. This book explains how ignoring red flags fractures your inner compass, and separates intuition from trauma fear.\n\nIt looks at why smart, capable Filipina women talk themselves out of what they saw, and how to end the self-blame loop with accountability without shame. It covers the habit of polling friends before trusting yourself, and keeping small promises to yourself. Later chapters cover re-calibrating your red-flag radar without becoming cynical, navigating family pressure and OFW isolation, scripts for honoring your gut, and becoming the woman you can always count on.",
@@ -1978,7 +2132,9 @@
         "How to honor your gut without over-explaining"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Self-Trust Rebuild Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women who doubt their judgment after a difficult relationship, and women rebuilding confidence in their intuition."
+      "who_its_for": "Women who doubt their judgment after a difficult relationship, and women rebuilding confidence in their intuition.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 70,
@@ -1993,7 +2149,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-70.jpg",
       "short_blurb": "A clear readiness checklist for dating again, covering closure, non-negotiables, pacing and spotting recycled patterns early.",
       "synopsis": "Lonely is not the same thing as ready. This book describes five illusions of readiness that pull women back into old patterns, and covers emotional closure without his apology.\n\nIt sets out the seven pillars of real dating readiness, and helps you clarify non-negotiables before downloading an app. It covers dating without desperation amid family pressure and OFW loneliness, and pacing early dating by vetting character over 90 days. Later chapters cover spotting recycled dynamics, protecting your peace, finances and schedule, scripts for slowing down, and opening your heart with eyes wide open.",
@@ -2005,7 +2161,9 @@
         "How to spot old patterns in a new person"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Real Dating Readiness Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women considering dating again after a breakup, and women who want to avoid repeating old patterns."
+      "who_its_for": "Women considering dating again after a breakup, and women who want to avoid repeating old patterns.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 71,
@@ -2020,7 +2178,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-71.jpg",
       "short_blurb": "A guide to recognizing quiet green flags in early dating, from steady follow-through and accountability to respect for boundaries and financial reliability.",
       "synopsis": "Real green flags often look quiet at first. This book describes the quiet architecture of emotional maturity, and consistency without fireworks.\n\nIt covers how a mature man handles \"no\" and small disappointments, accountability in real time, and emotional regulation under everyday stress. It looks at transparency over mystery, respect for your time, pace and boundaries, how he treats waitstaff, family, friends and former partners, and financial stewardship. The final chapter is about learning to receive healthy effort without waiting for the catch.",
@@ -2032,7 +2190,9 @@
         "How to receive healthy effort without suspicion"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Early-Dating Green Flag Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women dating again who want to recognize healthy partners, and anyone learning what emotional maturity looks like."
+      "who_its_for": "Women dating again who want to recognize healthy partners, and anyone learning what emotional maturity looks like.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 72,
@@ -2047,7 +2207,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-72.jpg",
       "short_blurb": "A guide to telling anxious sparks apart from genuine attraction, and to building real passion inside calm, steady love.",
       "synopsis": "Butterflies sometimes mean danger, not destiny. This book describes the anatomy of toxic chemistry, including intermittent rewards and emotional whiplash, and why steady warmth feels strange after years of chaos.\n\nIt separates anxious sparks from genuine attraction, and questions the \"slow burn\" myth by showing why healthy desire deepens over time. It covers the drama loop, and unlearning \"struggle love\" storylines. Later chapters describe what emotional safety feels like on an ordinary day, building passion inside calm love, handling the urge to sabotage a good man, and choosing steady love.",
@@ -2059,7 +2219,9 @@
         "How to build passion inside calm love"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Safe Love vs. Toxic Chemistry Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women drawn to intense, unpredictable relationships, and women learning to value steady warmth."
+      "who_its_for": "Women drawn to intense, unpredictable relationships, and women learning to value steady warmth.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 73,
@@ -2074,7 +2236,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-73.jpg",
       "short_blurb": "A practical communication guide with a three-part calm request formula, for saying what you need directly without hints or eggshells.",
       "synopsis": "Silence never protects a relationship. This book explains the eggshell habit, why high-empathy women swallow their needs, and compares dropping hints with direct clarity.\n\nIt introduces the three-part calm request formula, and shows how to name needs early without sounding needy. It covers holding your tone steady, choosing the right timing, and expressing emotional, practical and time needs. Later chapters describe how a high-value partner responds, what to do when directness triggers defensiveness, and building a partnership where your voice is welcome.",
@@ -2086,7 +2248,9 @@
         "How a healthy partner responds to direct requests"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Direct Communication Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women who hold back their needs to keep the peace, and couples who want clearer, calmer communication."
+      "who_its_for": "Women who hold back their needs to keep the peace, and couples who want clearer, calmer communication.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 74,
@@ -2101,7 +2265,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-74.jpg",
       "short_blurb": "A guide to healthy conflict, covering silent treatment, scorekeeping, listening, real apologies and recurring disagreements.",
       "synopsis": "Healthy couples still disagree, and how you fight shapes your future. This book questions the myth of the \"peaceful\" couple who never fights, and explains why silent treatment is not \"cooling off.\"\n\nIt covers ending the scorekeeping ledger, opening a hard conversation without triggering a war, and staying on the same team. It teaches listening to understand, keeping outsiders out of private disagreements, and the anatomy of a real apology. Later chapters cover solving recurring disagreements and what to do when only one person wants to fight fair.",
@@ -2113,7 +2277,9 @@
         "What to do when only one partner fights fair"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Fighting Fair Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Couples who struggle with conflict, silent treatment or scorekeeping, and women who want disagreements to lead to repair."
+      "who_its_for": "Couples who struggle with conflict, silent treatment or scorekeeping, and women who want disagreements to lead to repair.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 75,
@@ -2128,7 +2294,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-75.jpg",
       "short_blurb": "A practical guide to honest money agreements for couples, covering fair contributions, shared and separate accounts, secret debts and monthly money dates.",
       "synopsis": "Love needs honest money agreements, not silent assumptions. This book explains why talking about money is an act of respect, and that equality does not always mean 50/50.\n\nIt introduces the \"yours, mine, and ours\" architecture, and shows how to spot financial control disguised as \"taking care of you.\" It covers breadwinner duties, family support and remittances, secret debts and financial infidelity, and protecting respect when you earn more. Later chapters introduce the monthly money date, cover protecting yourself before leases, property or marriage, and building shared prosperity.",
@@ -2140,7 +2306,9 @@
         "How to run a monthly money date"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Money as Equals Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Couples building financial agreements, women who want transparency about money, and partners navigating family support and remittances."
+      "who_its_for": "Couples building financial agreements, women who want transparency about money, and partners navigating family support and remittances.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 76,
@@ -2155,7 +2323,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 249,
       "cover": "/img/covers/book-76.jpg",
       "short_blurb": "A guide to staying yourself inside a relationship, protecting your career, friendships, solitude and voice, and reclaiming your identity if you feel lost.",
       "synopsis": "Love should expand your world, never shrink it. This book explains how self-erasure starts with the quiet habits of the \"chameleon partner,\" and separates enmeshment from interdependence.\n\nIt covers protecting your career and ambition, why friendships are non-negotiable, and the value of solitude, hobbies and rest. It shows how to spot subtle isolation disguised as \"protective love,\" and how to keep your own voice, opinions and style. Later chapters cover staying yourself through marriage, motherhood and transitions, reclaiming your identity if you feel lost, and two whole lives in one partnership.",
@@ -2167,7 +2335,9 @@
         "How to reclaim your identity"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Identity Inside Love Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Women who feel they have lost themselves in a relationship, and partners who want closeness without losing independence."
+      "who_its_for": "Women who feel they have lost themselves in a relationship, and partners who want closeness without losing independence.",
+      "christmas_price": 249,
+      "regular_price": 319
     },
     {
       "number": 77,
@@ -2182,7 +2352,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-77.jpg",
       "short_blurb": "An empowering guide for single mothers dating with high standards, covering red-flag types, when to introduce a man to your children, and protecting your child's future.",
       "synopsis": "Your child does not lower your value; your child raises your standard. This book dismantles the \"baggage\" lie and supports dating without guilt.\n\nIt describes four red-flag types who specifically target single moms, and the sacred boundary of when and how a man earns the right to meet your children. It covers vetting character, patience and maturity, and navigating co-parenting drama, exes and OFW distance. Later chapters cover protecting your time and energy, discipline and boundaries once he enters your family, financial clarity, ignoring judgmental opinions, and what genuine high-value love looks like for a single mom.",
@@ -2194,7 +2364,9 @@
         "How to protect your child's future financially"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Single Mom High-Standards Self-Audit Scorecard, and a 30-Day Standards Reset Action Plan.",
-      "who_its_for": "Single mothers who want to date with high standards, including OFW mothers, and women protecting both themselves and their children."
+      "who_its_for": "Single mothers who want to date with high standards, including OFW mothers, and women protecting both themselves and their children.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 78,
@@ -2209,7 +2381,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 349,
       "cover": "/img/covers/book-78.jpg",
       "short_blurb": "A structured guide for OFW and long-distance couples, covering communication rhythms, trust, money, visits and realistic timelines for closing the gap.",
       "synopsis": "Distance does not break strong partnerships; vagueness does. This book explains the difference between real distance and convenient availability.\n\nIt covers building a communication rhythm that respects time zones and work, and trust without surveillance through transparency and calm boundaries. It explains why every healthy long-distance relationship needs a realistic closing-the-gap timeline, and covers money, remittances and financial clarity. Later chapters address loneliness and jealousy, family interference and gossip, making visits count, spotting slow fade and double lives, and deciding when to close the distance or close the chapter.",
@@ -2221,7 +2393,9 @@
         "How to spot slow fade and stalled promises"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Long-Distance Standards Self-Audit Scorecard, and a 30-Day Long-Distance Alignment Action Plan.",
-      "who_its_for": "OFWs and long-distance couples, and women who want structure, trust and realistic timelines in a long-distance relationship."
+      "who_its_for": "OFWs and long-distance couples, and women who want structure, trust and realistic timelines in a long-distance relationship.",
+      "christmas_price": 349,
+      "regular_price": 449
     },
     {
       "number": 79,
@@ -2236,7 +2410,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 299,
       "cover": "/img/covers/book-79.jpg",
       "short_blurb": "A warm guide for couples past the honeymoon phase, covering respect, effort, everyday affection, individuality and talking about desire.",
       "synopsis": "Comfort does not have to kill attraction. This book describes the roommate drift, how quiet complacency enters good relationships, and why respect is the foundation of long-term desire.\n\nIt covers ending the mothering trap, and healthy polarity that balances strength, softness and mutual leadership. It shows how to sustain effort by dating your partner on purpose, and covers everyday affection and micro-courtesies. Later chapters cover keeping your own spark, talking about physical intimacy without shame, protecting romance through busy seasons, and renewing admiration year after year.",
@@ -2248,7 +2422,9 @@
         "How to talk about intimacy openly"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Respect & Desire Vitality Self-Audit Scorecard, and a 30-Day Romance & Respect Reset Action Plan.",
-      "who_its_for": "Couples who feel they have drifted into roommate mode, and partners who want to keep effort, respect and affection alive."
+      "who_its_for": "Couples who feel they have drifted into roommate mode, and partners who want to keep effort, respect and affection alive.",
+      "christmas_price": 299,
+      "regular_price": 379
     },
     {
       "number": 80,
@@ -2263,7 +2439,7 @@
       "formats": [
         "PDF"
       ],
-      "price": null,
+      "price": 249,
       "cover": "/img/covers/book-80.jpg",
       "short_blurb": "A simple annual check-in framework for couples, covering four pillars of relationship health and turning insights into agreements for the year ahead.",
       "synopsis": "Great relationships review their health before crisis hits. This book compares preventive maintenance with emergency repair, and shows how to set up an annual check-in without making it feel like a performance review.\n\nIt walks through four pillars: emotional safety, communication and repair; respect, effort, affection and shared fun; money, shared goals and family boundaries; and individual growth, health and personal identity. It shows how to name small drifts early with warmth and zero blame, and how to turn insights into three concrete agreements. It covers what to do when an audit reveals unwillingness to grow, and closes with living the standards as a lifelong practice.",
@@ -2275,7 +2451,9 @@
         "How to turn insights into agreements for the year"
       ],
       "inside": "10 chapters, a Red Flag vs. Green Flag comparison table, the Annual Relationship Health Self-Audit Scorecard, and a 30-Day Annual Audit Implementation Action Plan.",
-      "who_its_for": "Couples in committed relationships or marriage who want a simple yearly check-in, and women who want to protect growth and peace over time."
+      "who_its_for": "Couples in committed relationships or marriage who want a simple yearly check-in, and women who want to protect growth and peace over time.",
+      "christmas_price": 249,
+      "regular_price": 319
     }
   ]
 }

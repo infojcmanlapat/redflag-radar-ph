@@ -4,12 +4,54 @@
   var REF_KEY = 'redflag_radar_order_ref_v1';
   var CUR = '₱';
 
-  function loadCart(){
+  var CATALOG_DATA = JSON.parse(document.getElementById('catalog-data').textContent);
+  var CATALOG = CATALOG_DATA.items;
+  var ALIASES = CATALOG_DATA.aliases || {};
+
+  function catalogItem(id){
+    return Object.prototype.hasOwnProperty.call(CATALOG, id) ? CATALOG[id] : null;
+  }
+  function currentItem(id, qty, old){
+    old = old || {};
+    var c = catalogItem(id);
+    qty = Math.floor(Number(qty));
+    if(!isFinite(qty) || qty < 1) qty = 1;
+    if(!c){
+      return { id: String(id || ''), title: String(old.title || 'Unavailable item'), subtitle: '', cover: '', price: null, qty: qty, unavailable: true };
+    }
+    var it = { id: id, title: c.title, subtitle: c.subtitle || '', cover: c.cover || '', price: c.price, qty: qty };
+    if(c.regular != null && c.regular > c.price) it.regular = c.regular;
+    return it;
+  }
+  function readCart(){
     try{
       var raw = localStorage.getItem(KEY);
-      var arr = raw ? JSON.parse(raw) : [];
-      return Array.isArray(arr) ? arr : [];
-    }catch(e){ return []; }
+      return raw || '';
+    }catch(e){ return ''; }
+  }
+  // Always use the current catalog, never prices saved in an older cart.
+  function loadCart(){
+    var raw = readCart();
+    var arr = [];
+    try{ arr = raw ? JSON.parse(raw) : []; }catch(e){ arr = []; }
+    if(!Array.isArray(arr)) arr = [];
+    var out = [];
+    arr.forEach(function(it){
+      if(!it || typeof it !== 'object') return;
+      var id = String(it.id || '');
+      if(Object.prototype.hasOwnProperty.call(ALIASES, id)) id = ALIASES[id];
+      var cur = currentItem(id, it.qty, it);
+      var found = out.find(function(x){ return x.id === cur.id; });
+      if(found) found.qty += cur.qty;
+      else out.push(cur);
+    });
+    if(raw){
+      var fresh = JSON.stringify(out);
+      if(fresh !== raw){
+        try{ localStorage.setItem(KEY, fresh); }catch(e){}
+      }
+    }
+    return out;
   }
   function saveCart(items){
     try{ localStorage.setItem(KEY, JSON.stringify(items)); }catch(e){}
@@ -20,7 +62,7 @@
     return (items || loadCart()).reduce(function(s, it){ return s + (Number(it.qty) || 1); }, 0);
   }
   function fmtPrice(p){
-    if(p === null || p === undefined || p === '' || isNaN(Number(p))) return 'Price coming soon';
+    if(p === null || p === undefined || p === '' || isNaN(Number(p))) return 'Unavailable';
     return CUR + Number(p).toLocaleString('en-PH', { minimumFractionDigits: 0, maximumFractionDigits: 2 });
   }
   function hasUnpriced(items){
@@ -49,12 +91,35 @@
     });
   }
   function addToCart(item){
+    if(!catalogItem(item.id)) return;
     var items = loadCart();
     var found = items.find(function(x){ return x.id === item.id; });
     if(found){ found.qty = (Number(found.qty) || 1) + 1; }
-    else { items.push({ id: item.id, title: item.title, subtitle: item.subtitle || '', cover: item.cover || '', price: item.price, qty: 1 }); }
+    else { items.push(currentItem(item.id, 1)); }
     saveCart(items);
-    toast('Added “' + item.title + '” to cart');
+    toast('Added “' + CATALOG[item.id].title + '” to cart');
+  }
+
+  function regularTotal(items){
+    return items.reduce(function(s, it){
+      return s + Number(it.regular != null ? it.regular : it.price) * (Number(it.qty) || 1);
+    }, 0);
+  }
+  function priceHTML(price, regular, qty){
+    qty = Number(qty) || 1;
+    if(price === null || price === undefined) return 'Unavailable';
+    var h = '<span class="price-now">' + fmtPrice(Number(price) * qty) + '</span>';
+    if(CATALOG_DATA.christmas && regular != null && regular > price){
+      h = '<span class="price-wrap">' + h + ' <del class="price-old" aria-label="Regular price ' + fmtPrice(Number(regular) * qty) + '">' + fmtPrice(Number(regular) * qty) + '</del></span>';
+    }
+    return h;
+  }
+  function savingsTotals(items, total){
+    if(total === null || !CATALOG_DATA.christmas) return '';
+    var reg = regularTotal(items);
+    if(reg <= total) return '';
+    return '<div class="sum-row"><span>Regular price</span><del class="price-old">' + fmtPrice(reg) + '</del></div>' +
+      '<div class="sum-row"><span class="xmas-label">Christmas Price</span><strong>You save ' + fmtPrice(reg - total) + '</strong></div>';
   }
 
   // Mobile nav
@@ -90,15 +155,7 @@
     var btn = e.target.closest('[data-add]');
     if(!btn) return;
     e.preventDefault();
-    var pRaw = btn.getAttribute('data-price');
-    var pVal = (pRaw === '' || pRaw === 'null' || pRaw === null) ? null : Number(pRaw);
-    addToCart({
-      id: btn.getAttribute('data-id') || '',
-      title: btn.getAttribute('data-title') || 'eBook',
-      subtitle: btn.getAttribute('data-subtitle') || '',
-      cover: btn.getAttribute('data-cover') || '',
-      price: isNaN(pVal) ? null : pVal
-    });
+    addToCart({ id: btn.getAttribute('data-id') || '' });
   });
 
   // Catalog filter & search on /ebooks/
@@ -162,24 +219,27 @@
       var total = calcTotal(items);
       var rows = items.map(function(it){
         var cov = it.cover ? '<img src="' + it.cover + '" alt="">' : '<div style="width:72px;height:96px;background:var(--surface);border-radius:8px"></div>';
-        var linePrice = it.price === null || it.price === undefined ? 'Price coming soon' : fmtPrice(Number(it.price) * (Number(it.qty) || 1));
+        var linePrice = it.price === null || it.price === undefined ? 'Unavailable' : fmtPrice(Number(it.price) * (Number(it.qty) || 1));
         return '<div class="cart-item" data-cid="' + it.id + '">' + cov +
           '<div><h3>' + esc(it.title) + '</h3>' +
           (it.subtitle ? '<div class="sub">' + esc(it.subtitle) + '</div>' : '') +
-          '<div class="sub" style="margin-top:4px;color:var(--burgundy);font-weight:600">' + fmtPrice(it.price) + '</div></div>' +
+          '<div class="sub" style="margin-top:4px;color:var(--burgundy);font-weight:600">' + priceHTML(it.price, it.regular, 1) + '</div>' +
+          (it.regular != null ? '<span class="xmas-label">Christmas Price</span>' : '') +
+          (it.unavailable ? '<div class="sub">This item is no longer available. Please remove it.</div>' : '') + '</div>' +
           '<div class="cart-item-r">' +
             '<div class="qty"><button type="button" data-qdec="' + it.id + '" aria-label="Decrease quantity">−</button><span>' + (Number(it.qty) || 1) + '</span><button type="button" data-qinc="' + it.id + '" aria-label="Increase quantity">+</button></div>' +
             '<div style="font-weight:700;font-size:14.5px">' + linePrice + '</div>' +
             '<button type="button" class="rmbtn" data-qrm="' + it.id + '">Remove</button>' +
           '</div></div>';
       }).join('');
-      var sumLabel = total === null ? 'Price coming soon' : fmtPrice(total);
+      var sumLabel = total === null ? 'Unavailable' : fmtPrice(total);
       cartPage.innerHTML = '<div class="cart-wrap">' +
         '<div class="cart-list">' + rows + '</div>' +
         '<aside class="cart-sum">' +
           '<h2>Order Summary</h2>' +
           '<div class="sum-row"><span>Items</span><strong>' + countCart(items) + '</strong></div>' +
-          '<div class="sum-row"><span>Format</span><strong>PDF &amp; ePub</strong></div>' +
+          '<div class="sum-row"><span>Format</span><strong>PDF</strong></div>' +
+          savingsTotals(items, total) +
           '<div class="sum-row total"><span>Total</span><span>' + sumLabel + '</span></div>' +
           '<a class="btn btn-primary" style="width:100%;margin-top:16px" href="' + BASE + '/checkout/">Proceed to Checkout →</a>' +
           '<a class="btn btn-outline" style="width:100%;margin-top:10px" href="' + BASE + '/ebooks/">Continue Browsing</a>' +
@@ -390,10 +450,10 @@
       var items = loadCart();
       var total = calcTotal(items);
       var unpriced = !items.length || hasUnpriced(items);
-      if(amtEl) amtEl.textContent = !items.length ? '—' : (total === null ? 'Price coming soon' : fmtPrice(total));
+      if(amtEl) amtEl.textContent = !items.length ? '—' : (total === null ? 'Unavailable' : fmtPrice(total));
       var fotot = document.getElementById('fotot');
       var foitems = document.getElementById('foitems');
-      if(fotot) fotot.value = total === null ? 'Price coming soon' : fmtPrice(total);
+      if(fotot) fotot.value = total === null ? 'Unavailable' : fmtPrice(total);
       if(foitems){
         foitems.value = items.map(function(it){
           return it.title + ' x' + (it.qty || 1) + ' (' + fmtPrice(it.price) + ')';
@@ -405,7 +465,7 @@
           pwarn.textContent = 'Your cart is empty. Add an eBook or bundle first before completing your order.';
         } else if(unpriced){
           pwarn.hidden = false;
-          pwarn.textContent = 'Prices are currently marked “Price coming soon”. Complete Order will unlock automatically as soon as prices are finalized.';
+          pwarn.textContent = 'An item in your cart is no longer available. Please remove it from your cart to complete your order.';
         } else {
           pwarn.hidden = true;
         }
@@ -415,10 +475,11 @@
           sumBox.innerHTML = '<h2>Order Summary</h2><p class="note">No items in cart yet. <a href="' + BASE + '/ebooks/" style="color:var(--burgundy);text-decoration:underline">Browse eBooks →</a></p>';
         } else {
           var listHtml = items.map(function(it){
-            return '<div class="cosum-item"><span>' + esc(it.title) + ' × ' + (it.qty || 1) + '</span><strong>' + fmtPrice(it.price) + '</strong></div>';
+            return '<div class="cosum-item"><span>' + esc(it.title) + ' × ' + (it.qty || 1) + '</span><strong>' + priceHTML(it.price, it.regular, it.qty || 1) + '</strong></div>';
           }).join('');
           sumBox.innerHTML = '<h2>Order Summary</h2>' + listHtml +
-            '<div class="cosum-total"><span>Total</span><span>' + (total === null ? 'Price coming soon' : fmtPrice(total)) + '</span></div>';
+            '<div class="cosum-savings">' + savingsTotals(items, total) + '</div>' +
+            '<div class="cosum-total"><span>Total</span><span>' + (total === null ? 'Unavailable' : fmtPrice(total)) + '</span></div>';
         }
       }
       checkReady();
@@ -456,6 +517,7 @@
 
     if(f){
       f.addEventListener('submit', function(e){
+        renderSummary();
         if(!checkReady()){
           e.preventDefault();
           if(msg){ msg.hidden = false; msg.textContent = 'Please complete all required fields and upload your payment screenshot.'; }
@@ -468,6 +530,15 @@
     renderSummary();
     document.addEventListener('cart:change', renderSummary);
   }
+
+  // Refresh prices if the page is restored from history or the cart changes in another tab.
+  function refreshCartViews(){
+    badge();
+    if(cartPage) renderCart();
+    document.dispatchEvent(new CustomEvent('cart:change'));
+  }
+  window.addEventListener('pageshow', function(e){ if(e.persisted) refreshCartViews(); });
+  window.addEventListener('storage', function(e){ if(e.key === KEY) refreshCartViews(); });
 
   badge();
 })();

@@ -344,6 +344,8 @@ button{font:inherit;cursor:pointer}
 
 /* Inner pages */
 .page{padding:44px 0 68px}
+.wrap.page{padding-left:24px;padding-right:24px}
+@media (max-width:640px){.wrap.page{padding-left:18px;padding-right:18px}}
 .page-head{margin-bottom:30px}
 .page-head h1{
   margin:0 0 10px;font-family:var(--font-display);font-size:clamp(30px,4vw,44px);color:var(--ink);
